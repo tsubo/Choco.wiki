@@ -6,11 +6,7 @@
 
 | キー | 値 |
 | ---- | --- |
-| webroot | |
-| site_title | |
-| theme | |
+| webroot | webrootディレクトリをドキュメントルートに設定出来ない時、webrootディレクトリのパスを指定。 |
+| site_title | HTMLの<title>タグに指定する文言を指定。 |
+| theme | テーマファイルを指定。 |
 
-| First Header  | Second Header |
-| ------------- | ------------- |
-| Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  |
