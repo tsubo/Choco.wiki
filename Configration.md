@@ -17,3 +17,13 @@ config.php - 設定ファイル
 | subtitle | ブログのサブタイトル |
 | limit_per_page | ブログの記事一覧で表示する件数 |
 
+###メール設定（問い合わせフォームの送信設定）
+| キー | 値 |
+| ---- | --- |
+| host | smtpサーバ名 |
+| port | ポート番号 |
+| encryption |  |
+| user | smtp認証ユーザ |
+| password | smtp認証パスワード |
+| from | 送信者アドレス |
+| to | 宛先アドレス |
