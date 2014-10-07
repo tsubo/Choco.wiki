@@ -35,3 +35,9 @@ config.php - 設定ファイル
 | limit_per_page_json | jsonデータ（ブログ）一覧に表示するMAX件数 |
 | limit_per_page_image | 画像一覧に表示するMAX件数 |
 | upload_max_file_size | アップロード可能なファイルサイズの上限（byte） |
+
+###Slim Framework設定
+キー | 値
+---- | ---
+debug | デバッグモード。画面にエラー内容を表示するかどうか
+log.enabled | デバッグログをhttpdのログに出力するかどうか
