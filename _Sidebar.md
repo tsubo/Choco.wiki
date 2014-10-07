@@ -4,3 +4,4 @@
 - [Customization](https://github.com/tsubo/Choco/wiki/Customization)
 - Architecture
  - [Directory Structure](https://github.com/tsubo/Choco/wiki/Directory-Structure)
+ - [Configration](https://github.com/tsubo/Choco/wiki/Configration)
