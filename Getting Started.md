@@ -47,6 +47,21 @@ wwwブラウザで http://localhost:8000 を表示
     ├── img
     └── theme
 ```
+|ディレクトリ|内容     |
+| --------- | ------- |
+|controller |リクエストされたURLに対する処理のPHPファイルを格納。Chocoをカスタマイズする時に使用。|
+|data       |ブログデータを格納しているjsonファイルを格納。|
+|model      |jsonファイル、画像ディレクトリを取り扱うPHPファイルを格納。Chocoをカスタマイズする時に使用。|
+|schema     |ブログデータを格納するjsonファイルの構造を定義。Chocoをカスタマイズする時に使用。|
+|vendor     |Chocoを構成するPHPライブラリを格納。|
+|view       ||
+|　layout   ||
+|　page     ||
+|　partial  ||
+|webroot    ||
+|　assets   ||
+|　img      ||
+|　theme    ||
 
 設定
 ----
