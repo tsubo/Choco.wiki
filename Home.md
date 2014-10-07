@@ -1,1 +1,6 @@
-Welcome to the Choco wiki!
+ようこそ
+-------
+
+このサイトでは Choco CMS の使い方を説明します。
+
+
