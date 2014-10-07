@@ -31,6 +31,22 @@ wwwブラウザで http://localhost:8000 を表示
 
 ディレクトリ構成
 ---------------
+```
+.
+├── controller
+├── data
+├── model
+├── schema
+├── vendor
+├── view
+│   ├── layout
+│   ├── page
+│   └── partial
+└── webroot
+    ├── assets
+    ├── img
+    └── theme
+```
 
 設定
 ----
