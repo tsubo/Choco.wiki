@@ -1,13 +1,20 @@
 コアコンポーネント
 ----------------
-#### Slim フレームワーク
-サーバサイドのMVCフレームワークとして [Slim](http://www.slimframework.com/) を使用。
+#### [Slim](http://www.slimframework.com/)フレームワーク
+サーバサイドのMVCフレームワーク
 
-#### Twig テンプレート
-PHPのテンプレートエンジンとして [Twig](http://twig.sensiolabs.org/) を使用。
+#### [Twig](http://twig.sensiolabs.org/)テンプレート
+PHPのテンプレートエンジン
 
-#### Twitter Bootstrap
-フロントエンドのフレームワーク（HTML,CSS,JS）として [Twitter Bootstrap](http://getbootstrap.com/) を使用。
+#### [Twitter Bootstrap](http://getbootstrap.com/)
+フロントエンドのフレームワーク（HTML,CSS,JS）
 
 その他のコンポーネント
 --------------------
+#### [Json Editor](https://github.com/jdorn/json-editor)
+管理画面のデータ入力フォーム（ブログ編集画面）をJson Schemaファイルから自動生成するにの使用
+
+#### [Swift Mailer](http://swiftmailer.org/)
+お問い合わせフォームのメール送信機能として使用
+
+
