@@ -15,7 +15,7 @@ config.php - 設定ファイル
 | ---- | --- |
 | title | ブログのタイトル |
 | subtitle | ブログのサブタイトル |
-| limit_per_page | ブログの記事一覧で表示する件数 |
+| limit_per_page | ブログ記事一覧に表示するMAX件数 |
 
 ###メール設定（問い合わせフォームの送信設定）
 | キー | 値 |
@@ -27,3 +27,11 @@ config.php - 設定ファイル
 | password | smtp認証パスワード |
 | from | 送信者アドレス |
 | to | 宛先アドレス |
+
+###Admin設定（管理者画面）
+| キー | 値 |
+| ---- | --- |
+| users | ログインユーザ名とパスワードを指定。配列で複数指定可能。 |
+| limit_per_page_json | jsonデータ（ブログ）一覧に表示するMAX件数 |
+| limit_per_page_image | 画像一覧に表示するMAX件数 |
+| upload_max_file_size | アップロード可能なファイルサイズの上限（byte） |
