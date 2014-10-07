@@ -22,7 +22,7 @@ config.php - 設定ファイル
 | ---- | --- |
 | host | smtpサーバ名 |
 | port | ポート番号 |
-| encryption |  |
+| encryption | smtpサーバに google mailを使用する時に必要。ssl or tls |
 | user | smtp認証ユーザ |
 | password | smtp認証パスワード |
 | from | 送信者アドレス |
