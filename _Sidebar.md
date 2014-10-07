@@ -5,3 +5,5 @@
 - Architecture
  - [Directory Structure](https://github.com/tsubo/Choco/wiki/Directory-Structure)
  - [Configration](https://github.com/tsubo/Choco/wiki/Configration)
+)
+- [Deployment](https://github.com/tsubo/Choco/wiki/Deployment)
