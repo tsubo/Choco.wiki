@@ -31,7 +31,7 @@ config.php - 設定ファイル
 ###Admin設定（管理者画面）
 | キー | 値 |
 | ---- | --- |
-| users | ログインユーザ名とパスワードを指定。配列で複数指定可能。 |
+| users | ログインユーザ名とパスワードを指定。配列で複数指定可能。**必ずデフォルト設定を変更してください。** |
 | limit_per_page_json | jsonデータ（ブログ）一覧に表示するMAX件数 |
 | limit_per_page_image | 画像一覧に表示するMAX件数 |
 | upload_max_file_size | アップロード可能なファイルサイズの上限（byte） |
