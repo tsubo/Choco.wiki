@@ -1,9 +1,9 @@
 - [Home](https://github.com/tsubo/Choco/wiki)
 - [Getting Started](https://github.com/tsubo/Choco/wiki/Getting-Started)
 - [Your Contents](https://github.com/tsubo/Choco/wiki/Your-Contents)
-- [Customization](https://github.com/tsubo/Choco/wiki/Customization)
 - Architecture
  - [Component](https://github.com/tsubo/Choco/wiki/Component)
  - [Directory Structure](https://github.com/tsubo/Choco/wiki/Directory-Structure)
  - [Configration](https://github.com/tsubo/Choco/wiki/Configration)
+- [Customization](https://github.com/tsubo/Choco/wiki/Customization)
 - [Deployment](https://github.com/tsubo/Choco/wiki/Deployment)
