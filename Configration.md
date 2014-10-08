@@ -5,7 +5,7 @@ config.php - 設定ファイル
 | キー | 値 |
 | ---- | --- |
 | webroot | webrootディレクトリをドキュメントルートに設定出来ない時、webrootディレクトリのパスを指定。 |
-| site_title | HTMLの<title>タグに指定する文言を指定。 |
+| site_title | HTMLの titleタグに指定する文言を指定。 |
 | theme | テーマファイルを指定。 |
 
 ###ブログ設定
