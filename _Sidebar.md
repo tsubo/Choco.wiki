@@ -1,5 +1,9 @@
 - [Home](https://github.com/tsubo/Choco/wiki)
 - [Getting Started](https://github.com/tsubo/Choco/wiki/Getting-Started)
+- Environment
+ - [Component](https://github.com/tsubo/Choco/wiki/Component)
+ - [Directory Structure](https://github.com/tsubo/Choco/wiki/Directory-Structure)
+ - [Configration](https://github.com/tsubo/Choco/wiki/Configration)
 - Your Contents
  - [Default Pages](https://github.com/tsubo/Choco/wiki/Default-Pages)
  - [Admin](https://github.com/tsubo/Choco/wiki/Admin)
@@ -7,9 +11,5 @@
  - Template
  - Design
  - Theme
-- Architecture
- - [Component](https://github.com/tsubo/Choco/wiki/Component)
- - [Directory Structure](https://github.com/tsubo/Choco/wiki/Directory-Structure)
- - [Configration](https://github.com/tsubo/Choco/wiki/Configration)
 - Customization
 - Deployment
