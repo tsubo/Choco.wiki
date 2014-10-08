@@ -18,10 +18,10 @@
 ```
 |ディレクトリ|内容     |
 | --------- | ------- |
-|controller |SlimフレームワークのRoutingファイルを格納。ブログや管理画面の機能を実装。 |
+|controller |SlimフレームワークのRoutingファイルを格納。<br>ブログや管理画面の機能を実装。 |
 |data       |json形式のデータファイル（ブログデータ）を格納。|
 |model      |jsonファイル、画像ディレクトリを取り扱うPHPのclassファイルを格納。|
-|schema     |Json Editorが使用する Json Schemaファイルを格納。ブログの編集画面/データ構造を定義。|
+|schema     |Json Editorが使用する Json Schemaファイルを格納。<br>ブログの編集画面/データ構造を定義。|
 |vendor     |Chocoを構成するPHPコンポーネントライブラリを格納。|
 |view       |Twigテンプレートファイルを格納。|
 |　layout   |レイアウト関連のテンプレートを格納。|
