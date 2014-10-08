@@ -17,9 +17,6 @@ view/layout
 
 <table>
   <tr>
-    <td>head（HTMLのheadタグ部分。CSSの指定等）</td>
-  </tr>
-  <tr>
     <td>header（メニューを表示）</td>
   </tr>
   <tr>
@@ -30,9 +27,6 @@ view/layout
   </tr>
   <tr>
     <td>footer（ページフッタを表示）</td>
-  </tr>
-  <tr>
-    <td>javascript（javascriptの指定）</td>
   </tr>
 </table>
 
