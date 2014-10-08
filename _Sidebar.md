@@ -2,7 +2,7 @@
 - [Getting Started](https://github.com/tsubo/Choco/wiki/Getting-Started)
 - Your Contents
  - Blog
- - Page Layout
+ - Page Template
  - Design
  - Theme
 - Architecture
