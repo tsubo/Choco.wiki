@@ -26,7 +26,7 @@ view/layout
     <td>document header（ページタイトル、説明文を表示）</td>
   </tr>
   <tr>
-    <td>content（ページの内容を表示）</td>
+    <td>content（レイアウト指定とページ内容の表示）</td>
   </tr>
   <tr>
     <td>footer（ページフッタを表示）</td>
