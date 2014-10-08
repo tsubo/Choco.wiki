@@ -1,8 +1,8 @@
 テンプレート
 -----------
 
-レイアウト
----------
+レイアウトファイル
+-----------------
 ```
 view/layout
 ├── 12.html.twig      コンテンツレイアウト（カラム構成無し）
@@ -17,7 +17,7 @@ view/layout
 
 <table>
   <tr>
-    <td>head（HTMLのheadタグ部分）</td>
+    <td>head（HTMLのheadタグ部分。CSSの指定等）</td>
   </tr>
   <tr>
     <td>header（メニューを表示）</td>
@@ -31,9 +31,13 @@ view/layout
   <tr>
     <td>footer（ページフッタを表示）</td>
   </tr>
+  <tr>
+    <td>javascript（javascriptの指定）</td>
+  </tr>
 </table>
 
 ### コンテンツレイアウト
+
 共通部品
 ---------
 ```
