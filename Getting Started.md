@@ -80,15 +80,15 @@ User/Passwordは config.php内で指定します。
      # content
      #--------------------#}
     {% block content %}
-      {% markdown %}        <--- markdown ブロックで囲む
+      {% markdown %}        <--- markdown ブロックで囲む。
         # Mark Down の例
-        ## ヘッダ2
+        ## ヘッダ2          <--- ここにmarkdownで自由にページ内容を記述します。
         ### ヘッダ3
 
         * リスト1
         * リスト2
         * リスト3
-      {% endmarkdown %}     <--- markdown ブロックで囲む
+      {% endmarkdown %}     <--- markdown ブロックで囲む。
     {% endblock %} {# content #}
   {% endembed %}
 {% endblock %} {# layout #}
