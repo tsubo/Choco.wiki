@@ -9,7 +9,7 @@
 Choco の[最新版をダウンロード](https://github.com/tsubo/Choco/zipball/master)して解凍
 
 ### git clone でインストール
-```
+```Shell
 git clone https://github.com/tsubo/Choco.git
 ```
 
