@@ -24,7 +24,7 @@ base.html.twigは上から順に以下のブロックで構成されています
 <head>...</head>
 <body>
   {% block header %}
-    {% include 'partial/header.html.twig' %}  {# header共通部品を挿入 #}
+    {% include 'partial/header.html.twig' %}  {# header共通部品を組込み #}
   {% endblock %}
   
   {% block doc_header %}
@@ -36,7 +36,7 @@ base.html.twigは上から順に以下のブロックで構成されています
   {% endblock %}
 
   {% block footer %}
-    {% include 'partial/footer.html.twig' %}  {# footer共通部品を挿入 #}
+    {% include 'partial/footer.html.twig' %}  {# footer共通部品を組込み #}
   {% endblock %}
 </body>
 </html>
@@ -86,7 +86,7 @@ view/page/new_page.html.twig
 {% extends "layout/base.html.twig" %}           {# 基本レイアウトを継承 #}
 
 {% block doc_header %}                          {# doc_heaerブロックを記述 #}
-  {% embed 'partial/doc_header.html.twig' %}	{# doc_header共通部品を挿入 #}
+  {% embed 'partial/doc_header.html.twig' %}	{# doc_header共通部品を埋め込み #}
     {% block content %}                         {# doc_headerのcontentブロックを記述 #}
       <h1>ページタイトル</h1>
       <p class="lead">ページの説明文</p>
@@ -95,7 +95,7 @@ view/page/new_page.html.twig
 {% endblock %}
 
 {% block layout %}                              {# layoutブロックを記述 #}
-  {% embed 'layout/8-3.html.twig' %}            {# コンテンツレイアウトを挿入 #}
+  {% embed 'layout/8-3.html.twig' %}            {# コンテンツレイアウトを埋め込み #}
     {% block content %}                         {# コンテンツレイアウトのcontentブロックを記述 #}
       コンテンツ内容 
     {% endblock %}
