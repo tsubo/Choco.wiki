@@ -38,8 +38,8 @@ User/Passwordは config.php内で指定します。
 -----------
 ページを作成するには view/pageディレクトリに .html.twigファイルを作成します。
 
-#### ①view/pageディレクトリに移動
-#### ②雛形ファイルをコピーして新しいページを作成
+##### ①view/pageディレクトリに移動
+##### ②雛形ファイルをコピーして新しいページを作成
 - _SKELETON.html.twig（雛形ファイル）をコピーしてファイル名を変更。
   この説明では new_page.html.twigとします。
 - http://localhost:8000/new_page で新しいページが表示されることを確認。
