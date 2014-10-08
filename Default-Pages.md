@@ -1,0 +1,20 @@
+```
+├── 404.html.twig
+├── _SKELETON.html.twig
+view/page
+├── admin
+│   ├── index.html.twig        管理画面ダッシュボード
+│   ├── image
+│   │   └── index.html.twig    画像一覧
+│   ├── json
+│   │   ├── data.html.twig     データ編集（ブログ記事）
+│   │   └── index.html.twig    データ一覧（ブログ記事一覧）
+│   └── login.html.twig        ログイン
+├── blog
+│   ├── index.atom.twig        ブログ記事Atom配信
+│   ├── index.html.twig        ブログ記事一覧
+│   └── post.html.twig         ブログ記事
+├── contact.html.twig          お問い合わせ
+├── index.html.twig            ホーム（トップページ）
+└── page.html.twig             ページ（サンプル）
+```
