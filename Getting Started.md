@@ -126,7 +126,7 @@ view/page/a/very/long/url.html.twig | /a/very/long/url
 </ul>
 ```
 - \_\_PATH\_\_と\_\_MENU_TITLE\_\_を変更する。  
-  ここではnew_page.html.twigが追加されたと想定。  
+  以下の例ではnew_page.html.twigが追加されたと想定。  
   ※\_\_PATH\_\_は２箇所あります。'/'の有無に注意して下さい。
 ```
 <li class="{{resource_uri == '/new_page' ? 'active'}}"><a href="{{siteUrl('new_page')}}">新しいページ</a></li>
