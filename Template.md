@@ -17,7 +17,6 @@ view/layout
 ```
 
 ### 基本レイアウト（base.html.twig）
-Chocoの各ページは base.html.twigを継承して、差分のみを記述します。  
 base.html.twigは上から順に以下のブロックで構成されています。
 ```Twig:base.html.twig
 <!DOCTYPE html>
@@ -53,6 +52,34 @@ footer     | ページフッタを表示
 TODO: ここにコンテンツレイアウトの説明を記述
 
 TODO: ここにコンテンツレイアウトの指定方法を記述
+
+ページ作成
+---------
+Chocoの各ページは base.html.twigを継承して、差分のみを記述します。  
+```
+{% extends "layout/base.html.twig" %}           {# 基本レイアウトを継承 #}
+
+{% block doc_header %}                          {# doc_heaerブロックを記述 #}
+  {% embed 'partial/doc_header.html.twig' %}	{# doc_header共通部品を挿入 #}
+    {% block content %}                         {# doc_headerのcontentブロックを記述 #}
+      <h1>ページタイトル</h1>
+      <p class="lead">ページの説明文</p>
+    {% endblock %}
+  {% endembed %}
+{% endblock %}
+
+{% block layout %}                              {# layoutブロックを記述 #}
+  {% embed 'layout/8-3.html.twig' %}            {# コンテンツレイアウトを挿入 #}
+    {% block content %}                         {# コンテンツレイアウトのcontentブロックを記述 #}
+      コンテンツ内容 
+    {% endblock %}
+
+    {% block sidebar %}                         {# コンテンツレイアウトのsidebarブロックを記述 #}
+      サイドバー内容
+    {% endblock %}
+  {% endembed %}
+{% endblock %}
+```
 
 共通部品
 ---------
