@@ -55,6 +55,10 @@ User/Passwordは config.php内で指定します。
 - \_\_DOC HEADER LEAD\_\_を変更。ページ上部に表示される、ページの説明文です。
 - http://localhost:8000/new_page でページ情報が変更されていることを確認。
 
+##### ④ページ内容を変更
+テキストエディタを使ってnew_page.html.twigの内容を変更します。  
+\_\_CONTENT\_\_の部分にHTMLでページ内容を記述します。
+
 メニューの変更
 -------------
 
