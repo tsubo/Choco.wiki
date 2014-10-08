@@ -9,7 +9,7 @@
 Choco の[最新版をダウンロード](https://github.com/tsubo/Choco/zipball/master)して解凍
 
 ### git clone でインストール
-```Shell
+```
 git clone https://github.com/tsubo/Choco.git
 ```
 
@@ -59,7 +59,7 @@ User/Passwordは config.php内で指定します。
 テキストエディタを使ってnew_page.html.twigの内容を変更します。  
 \_\_CONTENT\_\_の部分にHTMLでページ内容を記述します。
 
-```Twig:new_page.html.twig
+```
 {% block layout %}
   {% embed 'layout/12.html.twig' %}
     {#--------------------
