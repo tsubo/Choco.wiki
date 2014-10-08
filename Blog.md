@@ -14,11 +14,11 @@ update_at | 更新日（自動更新）
 create_at | 作成日（自動更新）
 
 ### ブログURL
-URL                   | ページ
-----------------------|--------------------------------
-/blog                 | ブログ記事一覧
-/blog/:id             | ブログ記事
-/blog/category/:value | ブログ記事一覧（カテゴ毎）
-/blog/tag/:value      | ブログ記事一覧（タグ毎）
-/blog/author/:value   | ブログ記事一覧（作者毎）
-/blog/atom            | atom配信
+URL                   | ページ                    | ページテンプレート（view/page/blog 以下）
+----------------------|--------------------------|--------------------
+/blog                 | ブログ記事一覧             | index.html.twig
+/blog/:id             | ブログ記事                | post.html.twig 
+/blog/category/:value | ブログ記事一覧（カテゴリ毎）| index.html.twig
+/blog/tag/:value      | ブログ記事一覧（タグ毎）    | index.html.twig 
+/blog/author/:value   | ブログ記事一覧（作者毎）    | index.html.twig
+/blog/atom            | atom配信                  | index.atom.twig
