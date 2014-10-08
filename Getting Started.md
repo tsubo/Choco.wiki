@@ -66,7 +66,7 @@ User/Passwordは config.php内で指定します。
      # content
      #--------------------#}
     {% block content %}
-      __CONTENT__  <--- この部分にHTMLで自由にページ内容を記述します。
+      __CONTENT__  <--- この部分にHTMLでページ内容を記述します。
     {% endblock %} {# content #}
   {% endembed %}
 {% endblock %} {# layout #}
@@ -82,7 +82,7 @@ User/Passwordは config.php内で指定します。
     {% block content %}
       {% markdown %}        <--- markdown ブロックで囲む。
         # Mark Down の例
-        ## ヘッダ2          <--- ここにmarkdownで自由にページ内容を記述します。
+        ## ヘッダ2          <--- ここにmarkdownでページ内容を記述します。
         ### ヘッダ3
 
         * リスト1
