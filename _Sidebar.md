@@ -10,5 +10,5 @@
  - [Component](https://github.com/tsubo/Choco/wiki/Component)
  - [Directory Structure](https://github.com/tsubo/Choco/wiki/Directory-Structure)
  - [Configration](https://github.com/tsubo/Choco/wiki/Configration)
-- [Customization](https://github.com/tsubo/Choco/wiki/Customization)
-- [Deployment](https://github.com/tsubo/Choco/wiki/Deployment)
+- Customization
+- Deployment
