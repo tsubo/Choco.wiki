@@ -40,24 +40,24 @@ User/Passwordは config.php内で指定します。
 
 ##### ①view/pageディレクトリに移動
 ##### ②雛形ファイルをコピーして新しいページを作成
-- _SKELETON.html.twig（雛形ファイル）をコピーしてファイル名を変更。
+- **_SKELETON.html.twig**（雛形ファイル）をコピーしてファイル名を変更。
   この説明では new_page.html.twigとします。
 - http://localhost:8000/new_page で新しいページが表示されることを確認。
 
 ##### ③ページ情報を変更
 テキストエディタを使ってnew_page.html.twigの内容を変更します。
-- \_\_PAGE_TITLE\_\_を変更。HTMLの titleタグの内容となり
-- \_\_BODY_ID\_\_を変更。HTMLの bodyタグの id属性となります。  
+- **\_\_PAGE_TITLE\_\_**を変更。HTMLの titleタグの内容となり
+- **\_\_BODY_ID\_\_**を変更。HTMLの bodyタグの id属性となります。  
   cssでページ固有の設定をする時に使用します。  
   ページ毎にユニークな任意のidを指定します。  
   必要が無ければ設定しなくても大丈夫です。
-- \_\_DOC HEADER TITLE\_\_を変更。ページ上部に表示されるタイトルです。
-- \_\_DOC HEADER LEAD\_\_を変更。ページ上部に表示される、ページの説明文です。
+- **\_\_DOC HEADER TITLE\_\_**を変更。ページ上部に表示されるタイトルです。
+- **\_\_DOC HEADER LEAD\_\_**を変更。ページ上部に表示される、ページの説明文です。
 - http://localhost:8000/new_page でページ情報が変更されていることを確認。
 
 ##### ④ページ内容を変更
 テキストエディタを使ってnew_page.html.twigの内容を変更します。  
-\_\_CONTENT\_\_の部分にHTMLでページ内容を記述します。
+**\_\_CONTENT\_\_**の部分にHTMLでページ内容を記述します。
 
 ```
 {% block layout %}
@@ -95,6 +95,5 @@ Markdown形式でページ内容を記述することも出来ます。
 
 メニューの変更
 -------------
-
 
 
