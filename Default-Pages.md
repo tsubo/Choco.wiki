@@ -33,4 +33,4 @@ view/page/page.html.twig     | /page
 view/page/contact.html.twig  | /contact
 view/page/404.html.twig      | 存在しないURLの時
 
-※ admin, blogディレクトリ以下のページファイルとURLの紐付けは、Slimフレームワークの Routing機能でプログラミングしている為、一概に上記様な関係になるとは限りません。admin, blogディレクトリ以下のファイル構成は変更しないでください。
+※ admin, blogディレクトリ以下のページファイルとURLの紐付けは、Slimフレームワークの Routing機能でプログラミングしている為、一概に上記の様な関係になるとは限りません。admin, blogディレクトリ以下のファイル構成は変更しないでください。
