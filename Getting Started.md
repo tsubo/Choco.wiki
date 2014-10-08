@@ -103,6 +103,7 @@ view/page/sub/index.html.twig       | /sub (上と同じ)
 view/page/sub/page.html.twig        | /sub/page
 view/page/a/very/long/url.html.twig | /a/very/long/url
 
-メニューの変更
+メニューの追加
 -------------
+新しく作成したページをメニューに追加するには view/partioal/header.html.twigファイルを編集します。
 
