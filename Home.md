@@ -18,4 +18,4 @@ Chocoはデータベースを使用しない、フラットファイル軽量CMS
 - GUI管理画面（ブログの投稿、画像・PDFファイルのアップロード）
 - レスポンシブデザイン（PC、タブレット、スマートフォンで表示可能）
 
-# [さあ、始めてみよう](https://github.com/tsubo/Choco/wiki/Getting-Started)
+## [さあ、始めてみよう](https://github.com/tsubo/Choco/wiki/Getting-Started)
