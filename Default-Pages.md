@@ -1,6 +1,4 @@
 ```
-├── 404.html.twig
-├── _SKELETON.html.twig
 view/page
 ├── admin
 │   ├── index.html.twig        管理画面ダッシュボード
@@ -14,6 +12,8 @@ view/page
 │   ├── index.atom.twig        ブログ記事Atom配信
 │   ├── index.html.twig        ブログ記事一覧
 │   └── post.html.twig         ブログ記事
+├── 404.html.twig              Not Found
+├── _SKELETON.html.twig        ページ雛形
 ├── contact.html.twig          お問い合わせ
 ├── index.html.twig            ホーム（トップページ）
 └── page.html.twig             ページ（サンプル）
