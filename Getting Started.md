@@ -71,7 +71,27 @@ User/Passwordは config.php内で指定します。
   {% endembed %}
 {% endblock %} {# layout #}
 ```
+Markdown形式でページ内容を記述することも出来ます。
+```
+{% block layout %}
+  {% embed 'layout/12.html.twig' %}
+    {#--------------------
+     # content
+     #--------------------#}
+    {% block content %}
+      {% markdown %}        <--- markdown ブロックで囲む
+        # Mark Down の例
+        ## ヘッダ2
+        ### ヘッダ3
 
+        * リスト1
+        * リスト2
+        * リスト3
+      {% endmarkdown %}     <--- markdown ブロックで囲む
+    {% endblock %} {# content #}
+  {% endembed %}
+{% endblock %} {# layout #}
+```
 メニューの変更
 -------------
 
