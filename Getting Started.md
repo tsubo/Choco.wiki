@@ -45,7 +45,7 @@ User/Passwordは config.php内で指定します。
 - http://localhost:8000/new_page で新しいページが表示されることを確認。
 ##### ③ページ情報を変更
 テキストエディタを使ってnew_page.html.twigの内容を変更します。
-- __PAGE_TITLE__を変更。HTMLの<title>タグの内容となります。
+- \_\_PAGE_TITLE\_\_を変更。HTMLの<title>タグの内容となります。
 - __BODY_ID__を変更。HTMLの<body>タグのid属性となります。
   cssでページ固有の設定をする時に使用する為に使用します。
 - __DOC HEADER TITLE__を変更。
