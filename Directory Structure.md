@@ -30,4 +30,4 @@
 |webroot    |サイトのドキュメントルート。|
 |　assets   |CSS, Javascriptを格納。|
 |　img      |画像、PDFファイルを格納。|
-|　theme    |テーマファイルを格納。|
+|　theme    |Twitter Bootstrapのテーマファイルを格納。|
