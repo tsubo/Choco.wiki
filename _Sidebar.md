@@ -3,7 +3,7 @@
 - Your Contents
  - Default Pages
  - Blog
- - Page Template
+ - Template
  - Design
  - Theme
 - Architecture
