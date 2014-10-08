@@ -21,3 +21,13 @@ view/page
 ├── index.html.twig            ホーム（トップページ）
 └── page.html.twig             ページ（サンプル）
 ```
+
+
+ページファイルの場所とURLの関係
+-----------------------------
+
+ページファイルの場所                  | URL
+------------------------------------|------------------
+view/page/index.html.twig           | /
+view/page/page.html.twig            | /page
+view/page/contact.html.twig         | /contact
