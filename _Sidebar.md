@@ -8,7 +8,7 @@
  - [Default Pages](https://github.com/tsubo/Choco/wiki/Default-Pages)
  - [Admin](https://github.com/tsubo/Choco/wiki/Admin)
  - [Blog](https://github.com/tsubo/Choco/wiki/Blog)
- - Template
+ - [Template](https://github.com/tsubo/Choco/wiki/Template)
  - Design
  - Theme
 - Customization
