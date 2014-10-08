@@ -59,6 +59,19 @@ User/Passwordは config.php内で指定します。
 テキストエディタを使ってnew_page.html.twigの内容を変更します。  
 \_\_CONTENT\_\_の部分にHTMLでページ内容を記述します。
 
+```new_page.html.twig
+{% block layout %}
+  {% embed 'layout/12.html.twig' %}
+    {#--------------------
+     # content
+     #--------------------#}
+    {% block content %}
+      __CONTENT__  <--- この部分にHTMLで自由にページ内容を記述します。
+    {% endblock %} {# content #}
+  {% endembed %}
+{% endblock %} {# layout #}
+```
+
 メニューの変更
 -------------
 
