@@ -31,4 +31,5 @@ view/page
 view/page/index.html.twig           | /
 view/page/page.html.twig            | /page
 view/page/contact.html.twig         | /contact
+view/page/admin/login.html.twig     | /admin/login
 view/page/404.html.twig             | 存在しないURLの時
