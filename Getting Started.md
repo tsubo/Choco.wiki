@@ -105,5 +105,8 @@ view/page/a/very/long/url.html.twig | /a/very/long/url
 
 メニューの追加
 -------------
-新しく作成したページをメニューに追加するには view/partioal/header.html.twigファイルを編集します。
+新しく作成したページをメニューに追加するには、テキストエディタで view/partial/header.html.twigファイルを編集します。
+##### ①view/partialディレクトリに移動
+##### ②peader.html.twig を編集
+
 
