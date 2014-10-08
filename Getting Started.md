@@ -46,6 +46,30 @@ User/Passwordは config.php内で指定します。
 
 ##### ③ページ情報を変更
 テキストエディタを使ってnew_page.html.twigの内容を変更します。
+```
+{#--------------------
+ # page title
+ #--------------------#}
+{% block page_title %}__PAGE TITLE__{% endblock %}
+
+{#-----------------------------------------------------
+ # body id (This is used to identify the page by css.)
+ #-----------------------------------------------------#}
+{% block body_id %}__BODY ID__{% endblock %}
+
+{#--------------------
+ # document header
+ #--------------------#}
+{% block doc_header %}
+  {% embed 'partial/doc_header.html.twig' %}
+    {% block content %}
+      <h1>__DOC HEADER TITLE__</h1>
+      <p class="lead">__DOC HEADER LEAD__</p>
+    {% endblock %}
+  {% endembed %}
+{% endblock %} {# dec_header #}
+```
+
 - **\_\_PAGE_TITLE\_\_**を変更。HTMLの titleタグの内容となります。
 - **\_\_BODY_ID\_\_**を変更。HTMLの bodyタグの id属性となります。  
   cssでページ固有の設定をする時に使用します。  
