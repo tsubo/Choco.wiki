@@ -53,6 +53,28 @@ TODO: ここにコンテンツレイアウトの説明を記述
 
 TODO: ここにコンテンツレイアウトの指定方法を記述
 
+共通部品
+---------
+ヘッダやフッタ、サイドバー等の共通部品テンプレートは view/parthial ディレクトリに格納されています。
+```
+view/partial/
+├── admin
+│   ├── doc_header_admin_image.html.twig
+│   ├── doc_header_admin_json.html.twig
+│   ├── panel_list_group1.html.twig
+│   ├── panel_list_group2.html.twig
+│   ├── sidebar_admin.html.twig
+│   └── sidebar_admin_json.html.twig
+├── blog
+│   ├── post_meta.html.twig
+│   └── sidebar_blog.html.twig
+├── doc_header.html.twig
+├── flash.html.twig
+├── footer.html.twig
+├── header.html.twig
+└── pagination.html.twig
+```
+
 ページ作成
 ---------
 Chocoの各ページは base.html.twigを継承して、差分のみを記述します。  
@@ -79,26 +101,4 @@ Chocoの各ページは base.html.twigを継承して、差分のみを記述し
     {% endblock %}
   {% endembed %}
 {% endblock %}
-```
-
-共通部品
----------
-ヘッダやフッタ、サイドバー等の共通部品テンプレートは view/parthial ディレクトリに格納されています。
-```
-view/partial/
-├── admin
-│   ├── doc_header_admin_image.html.twig
-│   ├── doc_header_admin_json.html.twig
-│   ├── panel_list_group1.html.twig
-│   ├── panel_list_group2.html.twig
-│   ├── sidebar_admin.html.twig
-│   └── sidebar_admin_json.html.twig
-├── blog
-│   ├── post_meta.html.twig
-│   └── sidebar_blog.html.twig
-├── doc_header.html.twig
-├── flash.html.twig
-├── footer.html.twig
-├── header.html.twig
-└── pagination.html.twig
 ```
