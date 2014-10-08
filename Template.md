@@ -17,16 +17,19 @@ view/layout
 
 <table>
   <tr>
-    <td>ヘッダ部（メニューを表示）</td>
+    <td>head（HTMLのheadタグ部分）</td>
   </tr>
   <tr>
-    <td>ドキュメントヘッダ部（ページタイトル、説明文を表示）</td>
+    <td>header（メニューを表示）</td>
   </tr>
   <tr>
-    <td>コンテンツ部（ページの内容を表示）</td>
+    <td>document header（ページタイトル、説明文を表示）</td>
   </tr>
   <tr>
-    <td>フッタ部</td>
+    <td>content（ページの内容を表示）</td>
+  </tr>
+  <tr>
+    <td>footer（ページフッタを表示）</td>
   </tr>
 </table>
 
