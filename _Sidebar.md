@@ -1,6 +1,7 @@
 - [Home](https://github.com/tsubo/Choco/wiki)
 - [Getting Started](https://github.com/tsubo/Choco/wiki/Getting-Started)
 - Your Contents
+ - Default Pages
  - Blog
  - Page Template
  - Design
