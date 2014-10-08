@@ -117,7 +117,9 @@ User/Passwordは config.php内で指定します。
 {% endblock %} {# layout #}
 ```
 
-####ページファイルの場所とURLの関係
+ページファイルの場所とURLの関係
+-----------------------------
+
 ページファイルの場所                  | URL
 ------------------------------------|------------------
 view/page/index.html.twig           | /
@@ -131,8 +133,8 @@ view/page/a/very/long/url.html.twig | /a/very/long/url
 新しく作成したページをメニューに追加するには、テキストエディタで view/partial/header.html.twigファイルを編集します。
 #### ①view/partialディレクトリに移動
 #### ②peader.html.twig を編集
-- MENU ITEM SKELETON と書かれた部分の li タグをコピーして  
-  li タグを１行増やします。
+MENU ITEM SKELETON と書かれた部分の li タグをコピーして  
+li タグを１行増やします。
 ```
 <ul class="nav navbar-nav">
   {# Menu Item #}
@@ -148,13 +150,14 @@ view/page/a/very/long/url.html.twig | /a/very/long/url
    -------------------------------- #}
 </ul>
 ```
-- \_\_PATH\_\_と\_\_MENU_TITLE\_\_を変更する。  
-  以下の例ではnew_page.html.twigが追加されたと想定。  
-  ※\_\_PATH\_\_は２箇所あります。'/'の有無に注意して下さい。
+
+\_\_PATH\_\_と\_\_MENU_TITLE\_\_を変更する。  
+以下の例ではnew_page.html.twigが追加されたと想定。  
+※\_\_PATH\_\_は２箇所あります。'/'の有無に注意して下さい。
 ```
 <li class="{{resource_uri == '/new_page' ? 'active'}}"><a href="{{siteUrl('new_page')}}">新しいページ</a></li>
 ```
 
-- http://localhost:8000 で新しいメニューが表示されることを確認。
+http://localhost:8000 で新しいメニューが表示されることを確認。
 
 
