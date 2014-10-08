@@ -48,7 +48,8 @@ User/Passwordは config.php内で指定します。
 テキストエディタを使ってnew_page.html.twigの内容を変更します。
 - \_\_PAGE_TITLE\_\_を変更。HTMLの titleタグの内容となり
 - \_\_BODY_ID\_\_を変更。HTMLの bodyタグの id属性となります。  
-  cssでページ固有の設定をする時に使用します。ページ毎にユニークな任意のidを指定します。  
+  cssでページ固有の設定をする時に使用します。  
+  ページ毎にユニークな任意のidを指定します。  
   必要が無ければ設定しなくても大丈夫です。
 - \_\_DOC HEADER TITLE\_\_を変更。
 - \_\_DOC HEADER LEAD\_\_を変更。
