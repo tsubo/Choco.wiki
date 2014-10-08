@@ -72,7 +72,7 @@ User/Passwordは config.php内で指定します。
 {% endblock %} {# layout #}
 ```
 
-Markdown形式でページ内容を記述することも出来ます。
+[Markdown形式](http://ja.wikipedia.org/wiki/Markdown)でページ内容を記述することも出来ます。
 ```
 {% block layout %}
   {% embed 'layout/12.html.twig' %}
@@ -105,5 +105,4 @@ view/page/a/very/long/url.html.twig | /a/very/long/url
 
 メニューの変更
 -------------
-
 
