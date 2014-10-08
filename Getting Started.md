@@ -72,6 +72,7 @@ User/Passwordは config.php内で指定します。
 {% endblock %} {# layout #}
 ```
 
+
 Markdown形式でページ内容を記述することも出来ます。
 ```
 {% block layout %}
