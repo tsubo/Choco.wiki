@@ -38,14 +38,16 @@ User/Passwordは config.php内で指定します。
 -----------
 ページを作成するには view/pageディレクトリに .html.twigファイルを作成します。
 
-##### ①view/pageディレクトリに移動
-##### ②雛形ファイルをコピーして新しいページを作成
+#### ①view/pageディレクトリに移動
+#### ②雛形ファイルをコピーして新しいページを作成
 - **_SKELETON.html.twig**（雛形ファイル）をコピーしてファイル名を変更。
   この説明では new_page.html.twigとします。
 - http://localhost:8000/new_page で新しいページが表示されることを確認。
 
-##### ③ページ情報を変更
-テキストエディタを使ってnew_page.html.twigの内容を変更します。
+#### ③ページ情報を変更
+- テキストエディタを使ってnew_page.html.twigの内容を変更します。
+- 変更後にhttp://localhost:8000/new_page でページ情報が変更されていることを確認。
+
 ```
 {#--------------------
  # page title
@@ -69,17 +71,14 @@ User/Passwordは config.php内で指定します。
   {% endembed %}
 {% endblock %} {# dec_header #}
 ```
+変更箇所            | 内容
+-------------------|-----
+\_\_PAGE_TITLE\_\_ | HTMLの titleタグ
+\_\_BODY_ID\_\_    | HTMLの bodyタグの id属性。ページ固有のIDを任意に指定。cssでページ固有の設定をする為に使用します。必要が無ければ設定しなくても大丈夫です。
+\_\_DOC HEADER TITLE\_\_ | ページ上部に表示されるタイトル
+\_\_DOC HEADER LEAD\_\_  | ページ上部に表示される、ページの説明文
 
-- **\_\_PAGE_TITLE\_\_**を変更。HTMLの titleタグの内容となります。
-- **\_\_BODY_ID\_\_**を変更。HTMLの bodyタグの id属性となります。  
-  cssでページ固有の設定をする時に使用します。  
-  ページ毎にユニークな任意のidを指定します。  
-  必要が無ければ設定しなくても大丈夫です。
-- **\_\_DOC HEADER TITLE\_\_**を変更。ページ上部に表示されるタイトルです。
-- **\_\_DOC HEADER LEAD\_\_**を変更。ページ上部に表示される、ページの説明文です。
-- http://localhost:8000/new_page でページ情報が変更されていることを確認。
-
-##### ④ページ内容を変更
+#### ④ページ内容を変更
 テキストエディタを使ってnew_page.html.twigの内容を変更します。  
 **\_\_CONTENT\_\_**の部分にHTMLでページ内容を記述します。
 
@@ -118,7 +117,7 @@ User/Passwordは config.php内で指定します。
 {% endblock %} {# layout #}
 ```
 
-#####ページファイルの場所とURLの関係
+####ページファイルの場所とURLの関係
 ページファイルの場所                  | URL
 ------------------------------------|------------------
 view/page/index.html.twig           | /
@@ -130,8 +129,8 @@ view/page/a/very/long/url.html.twig | /a/very/long/url
 メニューの追加
 -------------
 新しく作成したページをメニューに追加するには、テキストエディタで view/partial/header.html.twigファイルを編集します。
-##### ①view/partialディレクトリに移動
-##### ②peader.html.twig を編集
+#### ①view/partialディレクトリに移動
+#### ②peader.html.twig を編集
 - MENU ITEM SKELETON と書かれた部分の li タグをコピーして  
   li タグを１行増やします。
 ```
