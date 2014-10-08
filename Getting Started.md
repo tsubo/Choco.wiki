@@ -120,7 +120,7 @@ MENU ITEM SKELETON と書かれた部分の li タグをコピーして li タ�
 
   <li class="{{resource_uri == '__PATH__' ? 'active'}}"><a href="{{siteUrl('__PATH__')}}">__MENU_TITLE__</a></li>
 
-  {# ----- MENU ITEM SKELETON -----  ↓ ここをコピーして ↑ 上に１行 li タグを増やす
+  {# ----- MENU ITEM SKELETON -----  *** ↓ ここをコピーして ↑ 上に１行 li タグを増やす ***
   <li class="{{resource_uri == '__PATH__' ? 'active'}}"><a href="{{siteUrl('__PATH__')}}">__MENU_TITLE__</a></li>
    -------------------------------- #}
 </ul>
