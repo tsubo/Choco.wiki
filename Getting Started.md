@@ -22,6 +22,7 @@ php composer.phar install
 
 動作確認
 -------
+**webroot**ディレクトリに移動し、PHPビルトインサーバでChocoを起動
 ```
 cd your_choco_dir/webroot
 php -S localhost:8000
