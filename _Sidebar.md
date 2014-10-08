@@ -1,6 +1,10 @@
 - [Home](https://github.com/tsubo/Choco/wiki)
 - [Getting Started](https://github.com/tsubo/Choco/wiki/Getting-Started)
-- [Your Contents](https://github.com/tsubo/Choco/wiki/Your-Contents)
+- Your Contents
+ - Blog
+ - Page Layout
+ - Design
+ - Theme
 - Architecture
  - [Component](https://github.com/tsubo/Choco/wiki/Component)
  - [Directory Structure](https://github.com/tsubo/Choco/wiki/Directory-Structure)
