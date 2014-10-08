@@ -17,8 +17,8 @@ view/layout
 ```
 
 ### 基本レイアウト（base.html.twig）
-- Chocoの各ページは base.html.twigを継承して、差分のみを記述します。
-- base.html.twigは上から順に以下のブロックで構成されています。
+Chocoの各ページは base.html.twigを継承して、差分のみを記述します。  
+base.html.twigは上から順に以下のブロックで構成されています。
 ```Twig:base.html.twig
 <!DOCTYPE html>
 <html lang="jp">
