@@ -94,6 +94,15 @@ Markdown形式でページ内容を記述することも出来ます。
 {% endblock %} {# layout #}
 ```
 
+####ページファイルの場所とURLの関係
+ページファイルの場所                  | URL
+------------------------------------|------------------
+view/page/index.html.twig           | /
+view/page/sub.html.twig             | /sub
+view/page/sub/index.html.twig       | /sub (上と同じ)
+view/page/sub/page.html.twig        | /sub/page
+view/page/a/very/long/url.html.twig | /a/very/long/url
+
 メニューの変更
 -------------
 
