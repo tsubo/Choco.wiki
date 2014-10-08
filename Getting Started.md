@@ -105,8 +105,8 @@ User/Passwordは config.php内で指定します。
      #--------------------#}
     {% block content %}
       {% markdown %}        <--- markdown ブロックで囲む。
-        # Mark Down の例
-        ## ヘッダ2          <--- ここにmarkdownでページ内容を記述します。
+        # Mark Down の例    <--- ここにmarkdownでページ内容を記述します。
+        ## ヘッダ2
         ### ヘッダ3
 
         * リスト1
@@ -154,7 +154,7 @@ li タグを１行増やします。
 
 \_\_PATH\_\_と\_\_MENU_TITLE\_\_を変更する。  
 \_\_PATH\_\_は２箇所あります。'/'の有無に注意して下さい。
-以下の例ではnew_page.html.twigが追加されたと想定。  
+以下はnew_page.html.twigを追加した例です。  
 ```
 <li class="{{resource_uri == '/new_page' ? 'active'}}"><a href="{{siteUrl('new_page')}}">新しいページ</a></li>
 ```
