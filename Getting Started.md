@@ -75,9 +75,9 @@ User/Passwordは config.php内で指定します。
 変更箇所            | 内容
 -------------------|-----
 \_\_PAGE_TITLE\_\_ | HTMLの titleタグ
-\_\_BODY_ID\_\_    | HTMLの bodyタグの id属性。<br>ページ固有のIDを任意に指定。<br>cssでページ固有の設定をする為に使用します。<br>必要が無ければ設定しなくても大丈夫です。
+\_\_BODY_ID\_\_    | HTMLの bodyタグの id属性。<br>必要が無ければ設定しなくても大丈夫です。
 \_\_DOC HEADER TITLE\_\_ | ページ上部に表示されるタイトル
-\_\_DOC HEADER LEAD\_\_  | ページ上部に表示される、ページの説明文
+\_\_DOC HEADER LEAD\_\_  | ページ上部に表示されるページの説明文
 
 #### ④ページ内容を変更
 テキストエディタを使ってnew_page.html.twigの内容を変更します。  
