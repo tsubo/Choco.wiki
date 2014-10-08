@@ -7,7 +7,7 @@ ChocoはPHPのシンプルなマイクロフレームワーク [Slim](http://www
 ChocoはPHPのテンプレートエンジンに [Twig](http://twig.sensiolabs.org/) を使用しています。既に基本レイアウト、ヘッダ、フッタ、サイドバー等のテンプレートファイルが組み込まれてておりますが、自由に修正、拡張が可能です。
 
 #### [Twitter Bootstrap](http://getbootstrap.com/)
-Chocoはフロントエンドのフレームワーク（HTML,CSS,JS）に [Twitter Bootstrap](http://getbootstrap.com/) を使用しています。レスポンシブデザインに対応している為、PC、タブレット、スマートフォンで表示可能なサイトが構築できます。また、流通しているBootstrapベースのテーマを組み込んでコーディングすることで、クォリティーの高いサイトを安価に作成することが可能です。
+Chocoはフロントエンドのフレームワーク（HTML,CSS,JS）に [Twitter Bootstrap](http://getbootstrap.com/) を使用しています。レスポンシブデザインに対応している為、PC、タブレット、スマートフォンで表示可能なサイトが構築できます。また、流通しているBootstrapベースのテーマを組み込んでコーディングすることで、クォリティーの高いサイトを簡単に作成することが可能です。
 
 その他のコンポーネント
 --------------------
