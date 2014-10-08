@@ -19,12 +19,34 @@ view/layout
 ### 基本レイアウト（base.html.twig）
 base.html.twigは上から順に以下のブロックで構成されています。
 
-ブロック         | 内容
-----------------|------
-header          | メニューを表示
-document header | ページタイトル、説明文を表示
-content         | コンテンツレイアウトを指定し<br>ページ内容とサイドバーを表示
-footer          | ページフッタを表示
+```Twig:base.html.twig
+<!DOCTYPE html>
+<html lang="jp">
+<head>...</head>
+<body>
+  {% block header %}
+    {% include 'partial/header.html.twig' %}
+  {% endblock %}
+  
+  {% block doc_header %}
+  {% endblock %}
+
+  {% block layout %}
+  {% endblock %}
+
+  {% block footer %}
+    {% include 'partial/footer.html.twig' %}
+  {% endblock %}
+</body>
+</html>
+```
+
+ブロック    | 内容
+-----------|------
+header     | メニューを表示
+doc_header | ページタイトル、説明文を表示
+layout     | コンテンツレイアウトを指定し<br>ページ内容とサイドバーを表示
+footer     | ページフッタを表示
 
 ### コンテンツレイアウト
 
