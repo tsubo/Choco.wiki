@@ -77,7 +77,9 @@ view/partial/
 
 ページ作成
 ---------
-Chocoの各ページは base.html.twigを継承して、差分のみを記述します。  
+Chocoの各ページは base.html.twigを継承して、差分のみを記述します。
+  
+view/page/new_page.html.twig
 ```
 {% extends "layout/base.html.twig" %}           {# 基本レイアウトを継承 #}
 
