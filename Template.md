@@ -15,20 +15,12 @@ view/layout
 
 ### 基本レイアウト（base.html.twig）
 base.html.twigは上から順に以下のブロックで構成されています。
-<table>
-  <tr>
-    <td>header（メニューを表示）</td>
-  </tr>
-  <tr>
-    <td>document header（ページタイトル、説明文を表示）</td>
-  </tr>
-  <tr>
-    <td>content（コンテンツレイアウトを指定しページ内容とサイドバーを表示）</td>
-  </tr>
-  <tr>
-    <td>footer（ページフッタを表示）</td>
-  </tr>
-</table>
+ブロック         | 内容
+----------------|------
+header          | メニューを表示
+document header | ページタイトル、説明文を表示
+content         | コンテンツレイアウトを指定しページ内容とサイドバーを表示
+footer          | ページフッタを表示
 
 ### コンテンツレイアウト
 
