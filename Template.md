@@ -13,7 +13,7 @@ view/layout
 └── base.html.twig    基本レイアウト
 ```
 
-### 基本レイアウト
+### 基本レイアウト（base.html.twig）
 
 <table>
   <tr>
