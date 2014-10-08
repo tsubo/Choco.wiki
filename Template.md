@@ -14,7 +14,7 @@ view/layout
 ```
 
 ### 基本レイアウト（base.html.twig）
-
+base.html.twigは上から順に以下のブロックで構成されています。
 <table>
   <tr>
     <td>header（メニューを表示）</td>
