@@ -108,5 +108,23 @@ view/page/a/very/long/url.html.twig | /a/very/long/url
 新しく作成したページをメニューに追加するには、テキストエディタで view/partial/header.html.twigファイルを編集します。
 ##### ①view/partialディレクトリに移動
 ##### ②peader.html.twig を編集
+MENU ITEM SKELETON と書かれた部分の li タグをコピーして li タグを１行増やします。
+
+```
+<ul class="nav navbar-nav">
+  {# Menu Item #}
+  <li class="{{resource_uri == '/' ? 'active'}}"><a href="{{siteUrl('/')}}">Home</a></li>
+  <li class="{{resource_uri == '/page' ? 'active'}}"><a href="{{siteUrl('page')}}">Page</a></li>
+  <li class="{{resource_uri starts with '/blog' ? 'active'}}"><a href="{{siteUrl('blog')}}">Blog</a></li>
+  <li class="{{resource_uri == '/contact' ? 'active'}}"><a href="{{siteUrl('contact')}}">Contact</a></li>
+
+  <li class="{{resource_uri == '__PATH__' ? 'active'}}"><a href="{{siteUrl('__PATH__')}}">__MENU_TITLE__</a></li>
+
+  {# ----- MENU ITEM SKELETON -----  ↓ ここをコピーして ↑ 上に１行 li タグを増やす
+  <li class="{{resource_uri == '__PATH__' ? 'active'}}"><a href="{{siteUrl('__PATH__')}}">__MENU_TITLE__</a></li>
+   -------------------------------- #}
+</ul>
+```
+
 
 
