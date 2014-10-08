@@ -24,17 +24,19 @@ base.html.twigは上から順に以下のブロックで構成されています
 <head>...</head>
 <body>
   {% block header %}
-    {% include 'partial/header.html.twig' %}
+    {% include 'partial/header.html.twig' %}  {# header共通部品を挿入 #}
   {% endblock %}
   
   {% block doc_header %}
+    {# 未定義 #}
   {% endblock %}
 
   {% block layout %}
+    {# 未定義 #}
   {% endblock %}
 
   {% block footer %}
-    {% include 'partial/footer.html.twig' %}
+    {% include 'partial/footer.html.twig' %}  {# footer共通部品を挿入 #}
   {% endblock %}
 </body>
 </html>
