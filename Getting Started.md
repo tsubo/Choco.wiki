@@ -133,7 +133,7 @@ view/page/a/very/long/url.html.twig | /a/very/long/url
 -------------
 新しく作成したページをメニューに追加するには、テキストエディタで view/partial/header.html.twigファイルを編集します。
 #### ①view/partialディレクトリに移動
-#### ②peader.html.twig を編集
+#### ②header.html.twig を編集
 MENU ITEM SKELETON と書かれた部分の li タグをコピーして  
 li タグを１行増やします。
 ```
