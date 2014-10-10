@@ -193,3 +193,21 @@ view/page/new_page.html.twig
 
 MarkDown
 --------
+[Markdown形式](http://ja.wikipedia.org/wiki/Markdown)でページ内容を記述することも出来ます。
+```
+{% block layout %}
+  {% embed 'layout/12.html.twig' %}
+    {% block content %}
+      {% markdown %}        <--- markdown ブロックで囲む。
+        # Mark Down の例    <--- ここにmarkdownでページ内容を記述します。
+        ## ヘッダ2
+        ### ヘッダ3
+
+        * リスト1
+        * リスト2
+        * リスト3
+      {% endmarkdown %}     <--- markdown ブロックで囲む。
+    {% endblock %}
+  {% endembed %}
+{% endblock %}
+```
