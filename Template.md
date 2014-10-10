@@ -142,21 +142,23 @@ view/page/new_page.html.twig
 ヘッダやフッタ、サイドバー等の共通部品テンプレートは view/parthial ディレクトリに格納されています。
 ```
 view/partial/
-├── admin
-│   ├── doc_header_admin_image.html.twig
-│   ├── doc_header_admin_json.html.twig
-│   ├── panel_list_group1.html.twig
-│   ├── panel_list_group2.html.twig
-│   ├── sidebar_admin.html.twig
-│   └── sidebar_admin_json.html.twig
-├── blog
-│   ├── post_meta.html.twig
-│   └── sidebar_blog.html.twig
-├── doc_header.html.twig
-├── flash.html.twig
-├── footer.html.twig
-├── header.html.twig
-└── pagination.html.twig
+├── admin                                   # 管理画面関連のテンプレートを格納
+│   ├── doc_header_admin_image.html.twig    # 画像管理関連のドキュメントヘッダ
+│   ├── doc_header_admin_json.html.twig     # jsonデータ（ブログ）関連のドキュメントヘッダ
+│   ├── panel_list_group1.html.twig         # メニューで使用するパネルリスト
+│   ├── panel_list_group2.html.twig         # サブメニューで使用するパネルリスト
+│   ├── sidebar_admin.html.twig             # メニュー
+│   └── sidebar_admin_json.html.twig        # jsonデータ（ブログ）用サブメニュー
+│
+├── blog                                    # ブログ関連のテンプレートを格納
+│   ├── post_meta.html.twig                 # ブログのメタデータ表示
+│   └── sidebar_blog.html.twig              # ブログのサイドバー
+│
+├── doc_header.html.twig                    # ドキュメントヘッダ
+├── flash.html.twig                         # エラーメッセージの表示
+├── footer.html.twig                        # フッタ
+├── header.html.twig                        # ヘッダ（メニュー）
+└── pagination.html.twig                    # ブログ等のページネーション
 ```
 
 ページ作成
