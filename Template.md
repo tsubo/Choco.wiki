@@ -115,7 +115,27 @@ base.html.twigの layoutブロックではコンテンツレイアウトを差�
 8-3.html.twig | 無し        | 8列       | 3列
 8-4.html.twig | 無し        | 8列       | 4列
 
-TODO: ここにコンテンツレイアウトの指定方法を記述
+##### コンテンツレイアウトの指定方法
+view/page/new_page.html.twig
+```
+{% extends "layout/base.html.twig" %}           {# 基本レイアウトを継承 #}
+...
+{% block layout %}                              {# layoutブロックを記述 #}
+  {% embed 'layout/8-3.html.twig' %}            {# コンテンツレイアウトを3列の右サイドバーに指定 #}
+    {% block content %}                         {# コンテンツレイアウトのcontentブロックを記述 #}
+      <h1>コンテンツ<h1>
+      <p>ここにHTMLでコンテンツを記述します</p>
+    {% endblock %}
+
+    {% block sidebar %}                         {# コンテンツレイアウトのsidebarブロックを記述 #}
+　　　　<ul>
+         <li>ここにサブメニューとか</li>
+         <li>バナー広告とか</li>
+       </ul>
+    {% endblock %}
+  {% endembed %}
+{% endblock %}
+```
 
 共通部品
 ---------
