@@ -54,7 +54,7 @@ extendsのようにincludeしたテンプレート内のblockを上書きする�
 
 #### その他の機能
 
-Twigには上記以外に様々な便利な機能があります。  
+Twigには上記以外にも様々な便利な機能があります。  
 詳細は [Twigのドキュメント](http://twig.sensiolabs.org/documentation)をご参照ください。
 
 レイアウトファイル
