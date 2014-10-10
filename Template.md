@@ -1,7 +1,39 @@
 テンプレート
 -----------
+Chocoでは[Twig](http://twig.sensiolabs.org/)テンプレートを使って、ページのレイアウトを構成しています。
+ここではレイアウト構成に必要なTwigの機能をご紹介します。
 
-TODO: ここにTwigを使ったレイアウト指定の概要を記述
+### テンプレートの埋め込み
+include文で他のテンプレートを埋め込むことができます。
+```
+{% include 'footer.html.twig' %}
+```
+
+### テンプレートの継承
+extend文で他のテンプレートを継承して、差分のみ記述することが出来ます。
+
+親テンプレート(parent.html.twig)
+```
+<!DOCTYPE html>
+<html>
+  <head>...</head>
+  <body>
+    <div id="content">
+      {% block content %}
+      {% endblock %}
+    </div>
+  </body>
+</html>
+```
+
+子テンプレート(child.html.twig)
+```
+{% extends "parent.html" %}
+{% block content %}
+  <h1>タイトル</h1>
+  <p>子テンプレートの中ではコンテンツの内容のみ記述できます。</p>
+{% endblock %}
+```
 
 レイアウトファイル
 -----------------
