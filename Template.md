@@ -40,7 +40,7 @@ include文で他のテンプレートを埋め込むことができます。
 ```
 
 #### embed（継承と埋め込み）
-embedはincludeとextendの機能を合わせた物です。
+embedはincludeとextendsの機能を合わせた物です。
 includeのように他のテンプレートを埋め込むことができて、
 extendsのようにincludeしたテンプレート内のblockを上書きすることもできます。
 
