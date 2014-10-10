@@ -20,6 +20,7 @@ extend文で他のテンプレートを継承して、差分のみ記述する�
   <body>
     <div id="content">
       {% block content %}
+        ここは子テンプレートで上書きできます。
       {% endblock %}
     </div>
   </body>
@@ -30,8 +31,11 @@ extend文で他のテンプレートを継承して、差分のみ記述する�
 ```
 {% extends "parent.html" %}
 {% block content %}
-  <h1>タイトル</h1>
-  <p>子テンプレートの中ではコンテンツの内容のみ記述できます。</p>
+  <h1>継承の例</h1>
+  <p>
+    親テンプレートのcontentブロックを
+    子テンプレートで上書きします。
+  </p>
 {% endblock %}
 ```
 
