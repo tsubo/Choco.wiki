@@ -129,7 +129,7 @@ view/page/new_page.html.twig
 
     {% block sidebar %}                         {# コンテンツレイアウトのsidebarブロックを記述 #}
 　　　　<ul>
-         <li>ここにサブメニューとか</li>
+         <li>サブメニューとか</li>
          <li>バナー広告とか</li>
        </ul>
     {% endblock %}
