@@ -3,7 +3,7 @@
 ここでは簡単な「おみくじ」ページを作成して Slim Frameworkの使い方をご紹介します。
 
 #### ①ルーティング
-controller/routing.phpに URLとPHPの処理を記述します。
+Chocoでは controller/routing.phpに ユーザが定義する URLとPHPの処理を記述します。
 
 contoller/routing.php
 ```
