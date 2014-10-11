@@ -2,7 +2,7 @@
 
 ここでは簡単な「おみくじ」ページを作成して Slim Frameworkの使い方をご紹介します。
 
-#### Routing
+#### ①ルーティング
 controller/routing.phpに URLとPHPの処理を記述します。
 
 contoller/routing.php
@@ -29,4 +29,31 @@ $app->get('/omikuji', function () use ($app){
   $app->render('page/omikuji.html.twig', $data);
 });
 ```
+
+#### ②テンプレートでパラメータ変数を展開
+```
+{% extends "layout/base.html.twig" %}
+{% block page_title %}おみくじ{% endblock %}
+{% block body_id %}omikuji{% endblock %}
+
+{% block doc_header %}
+  {% embed 'partial/doc_header.html.twig' %}
+    {% block content %}
+      <h1>おみくじ</h1>
+      <p class="lead">あなたの今日の運勢は？</p>
+    {% endblock %}
+  {% endembed %}
+{% endblock %}
+
+{% block layout %}
+  {% embed 'layout/12.html.twig' %}
+    {% block content %}
+      <div class="alert alert-{{ color }}">  <-- 'color'パラメータを展開（BootstrapのCSSで色を指定）
+        <h2>{{ result }}です</h2>            <-- 'result'パラメータを展開（おみくじの結果を表示）
+      </div>
+    {% endblock %}
+  {% endembed %}
+{% endblock %}
+```
+
 
