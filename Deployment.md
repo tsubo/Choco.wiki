@@ -36,3 +36,5 @@ RewriteRule ^ index.php [QSA,L]
 # Prevent file browsing
 Options -Indexes
 ```
+
+#### DocumentRootが設定出来ない場合
