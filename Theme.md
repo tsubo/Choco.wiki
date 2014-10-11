@@ -2,6 +2,7 @@
 ------
 
 Chocoでは設定ファイル(config.php)でBootstrapのテーマ(CSS)を切り替えることが出来ます。
+デフォルトで[Bootswatch](http://bootswatch.com/)で公開されている16のテーマをご利用いただけます。
 
 config.php
 ```
@@ -26,3 +27,26 @@ $config['theme'] = 'default';
 // $config['theme'] = 'united';
 // $config['theme'] = 'yeti';
 ```
+
+テーマ関連ファイルは webroot/theme ディレクトリに格納されています。
+```
+webroot/theme/
+├── cerulean
+├── cosmo
+├── cyborg
+├── darkly
+├── default
+├── flatly
+├── journal
+├── lumen
+├── paper
+├── readable
+├── sandstone
+├── simplex
+├── slate
+├── spacelab
+├── superhero
+├── united
+└── yeti
+```
+
