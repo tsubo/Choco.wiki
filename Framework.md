@@ -57,4 +57,5 @@ page/omikuji.html.twig
 {% endblock %}
 ```
 
-
+#### ③動作確認
+http://localhost:8000/omikuji を表示して動作確認。リロードする度に結果が変るはずです。
