@@ -62,5 +62,5 @@ http://localhost:8000/omikuji を表示して動作確認。
 リロードする度におみくじの結果が変るはずです。
 
 #### その他の機能
-[Slim Framework](http://www.slimframework.com/)には上記以外にも様々な便利な機能があります。
+[Slim Framework](http://www.slimframework.com/)には上記以外にも様々な便利な機能があります。  
 詳細は [Slim Frameworkのドキュメント](http://docs.slimframework.com/)をご参照ください。
