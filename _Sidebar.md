@@ -9,6 +9,6 @@
  - [Admin](https://github.com/tsubo/Choco/wiki/Admin)
  - [Blog](https://github.com/tsubo/Choco/wiki/Blog)
  - [Template](https://github.com/tsubo/Choco/wiki/Template)
- - Theme
+ - [Theme](https://github.com/tsubo/Choco/wiki/Theme)
 - Customization
 - Deployment
