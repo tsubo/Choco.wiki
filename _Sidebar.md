@@ -11,4 +11,4 @@
  - [Template](https://github.com/tsubo/Choco/wiki/Template)
  - [Theme](https://github.com/tsubo/Choco/wiki/Theme)
 - Customization
-- Deployment
+- [Deployment](https://github.com/tsubo/Choco/wiki/Deployment)
