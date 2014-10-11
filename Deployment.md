@@ -1,9 +1,9 @@
 サーバへのインストール
 --------------------
 
-* Chocoディレクトリを wwwサーバへアップロードします。  
-  FTPやSCPを使ってアップロードしてください。
-* wwwサーバで webrootディレクトリを DocumentRootに設定します。 
+Chocoディレクトリを wwwサーバへアップロードします。FTPやSCPを使ってアップロードしてください。
+
+wwwサーバで webrootディレクトリを DocumentRootに設定します。 
 ```
 choco_dir
 ├── config.php
