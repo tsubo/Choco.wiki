@@ -23,7 +23,7 @@ DocumentRoot /choco_dir/webroot
 ```
 
 ChocoではApacheの mod_rewrite機能が使えることが前提となっています。mod_rewriteを有効にして下さい。
-Apache意外のhttpサーバをご利用の場合は下記の.htaccessファイルと同等のURLリライト設定を行って下さい。
+Apache以外のhttpサーバをご利用の場合は下記の.htaccessファイルと同等のURLリライト設定を行って下さい。
 
 webroot/.htaccess
 ```
