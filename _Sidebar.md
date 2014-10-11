@@ -11,4 +11,5 @@
  - [Template](https://github.com/tsubo/Choco/wiki/Template)
  - [Theme](https://github.com/tsubo/Choco/wiki/Theme)
 - Customization
+ - [Slim Framework](https://github.com/tsubo/Choco/wiki/Slim-Framework)
 - [Deployment](https://github.com/tsubo/Choco/wiki/Deployment)
