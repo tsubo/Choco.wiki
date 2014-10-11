@@ -31,6 +31,7 @@ $app->get('/omikuji', function () use ($app){
 ```
 
 #### ②テンプレートでパラメータ変数を展開
+page/omikuji.html.twig
 ```
 {% extends "layout/base.html.twig" %}
 {% block page_title %}おみくじ{% endblock %}
