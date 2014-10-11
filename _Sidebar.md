@@ -11,5 +11,5 @@
  - [Template](https://github.com/tsubo/Choco/wiki/Template)
  - [Theme](https://github.com/tsubo/Choco/wiki/Theme)
 - Customization
- - [Framework](https://github.com/tsubo/Choco/wiki/Framework)
+ - [Routing](https://github.com/tsubo/Choco/wiki/Routing)
 - [Deployment](https://github.com/tsubo/Choco/wiki/Deployment)
