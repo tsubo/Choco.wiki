@@ -38,3 +38,16 @@ Options -Indexes
 ```
 
 #### DocumentRootが設定出来ない場合
+ドキュメントルートが設定出来ない場合や、Chocoをサブディレクトリにインストールしたい場合は config.phpのwebrootを設定してください。
+
+インストールディレクトリが以下の構成の時
+```
+document_root
+└── choco
+    └── webroot
+```
+config.phpのwebrootを以下の様に設定します。
+```
+$config['webroot'] = '/choco/webroot';
+```
+
