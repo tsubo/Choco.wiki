@@ -3,7 +3,7 @@
 
 * Chocoディレクトリを wwwサーバへアップロードします。  
   FTPやSCPを使ってアップロードしてください。
-* httpdサーバで webrootディレクトリを DocumentRootに設定します。 
+* wwwサーバで webrootディレクトリを DocumentRootに設定します。 
 ```
 Choco
 ├── config.php
