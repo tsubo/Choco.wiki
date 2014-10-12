@@ -25,7 +25,8 @@ $app->get('/omikuji', function () use ($app){
   // テンプレートに渡すパラメータ配列をセット
   $data = array(
     'result' => $omikuji[$index],
-    'color' => $colors[$index]
+    'color' => $colors[$index],
+    'image' => $babymetal
   );
   // テンプレートを表示
   $app->render('page/omikuji.html.twig', $data);
