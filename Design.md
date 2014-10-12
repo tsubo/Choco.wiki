@@ -1,3 +1,12 @@
 Chocoはフロントエンドのフレームワーク（HTML,CSS,JS）に [Bootstrap](http://getbootstrap.com/) を使用しています。Bootstrapをベースとして、ご自身のCSSを追記することでデザインを変更します。
 
 Bootstrapは統一感のある様々なパーツがあります。詳細は [Bootstrap](http://getbootstrap.com/)のドキュメントをご参照ください。
+
+#### CSSファイル
+Choco固有のCSSは webroot/assets/css/base.css ファイルに記述します。
+```
+webroot
+└── assets
+    └── css
+        └── base.css
+```
