@@ -13,6 +13,19 @@ webroot
 
 #### CSS変更例
 デフォルトでは紫色のドキュメントヘッダの色を変更してみます。
+
 base.css
 ```
+/*
+ * doc header
+ */
+.choco-doc-header {
+  background-color: #6f5499;
+  ...
+}
+...
+.choco-doc-header p {
+  color: #cdbfe3;
+  ...
+}
 ```
