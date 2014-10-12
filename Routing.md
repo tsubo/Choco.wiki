@@ -60,7 +60,7 @@ page/omikuji.html.twig
   {% embed 'layout/12.html.twig' %}
     {% block content %}
       <div class="alert alert-{{ color }}">  <-- 'color'パラメータを展開（BootstrapのCSSで色を指定）
-        <h2>{{ result }} Death!!</h2>            <-- 'result'パラメータを展開（おみくじの結果を表示）
+        <h2>{{ result }} Death!!</h2>        <-- 'result'パラメータを展開（おみくじの結果を表示）
       </div>
       <img class="img-responsive" src="{{ image }}">  <-- 'image'パラメータを展開（画像URL）
     {% endblock %}
