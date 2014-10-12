@@ -14,4 +14,5 @@
  - [Theme](https://github.com/tsubo/Choco/wiki/Theme)
 - Customization
  - [Routing](https://github.com/tsubo/Choco/wiki/Routing)
+ - [Json Schema](https://github.com/tsubo/Choco/wiki/Json-Schema)
  - [Debug](https://github.com/tsubo/Choco/wiki/Debug)
