@@ -24,10 +24,15 @@ base.css
   background-color: #2b1506;
   ...
 }
-...
+.choco-doc-header h1 {
+  ...
+  /* color: #fff; */
+  color: #fdf6f1;
+  ...
+}
 .choco-doc-header p {
 /* color: #cdbfe3; */
-  color: #f9e8db;
+  color: #f6d9c4;
   ...
 }
 ```
