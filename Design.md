@@ -32,7 +32,7 @@ webroot/assets/css/base.css
 }
 .choco-doc-header p {
 /* color: #cdbfe3; */
-  color: #fff2b2;
+  color: #f6d9c4;
   ...
 }
 ```
