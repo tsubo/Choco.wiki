@@ -22,7 +22,7 @@ data/blog.json
 ]
 ```
 
-Jsonスキーマ
+Json Shcema
 -----------
 ブログのデータ構造はJson Shcema形式でファイルに定義されています。Json Shemaを変更することでデータ項目の追加や変更、削除が行えます。また、Json Shcemaファイルを追加することで、ブログ以外にもJsonファイルを作成することが可能です。
 
