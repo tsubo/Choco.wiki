@@ -26,7 +26,7 @@ webroot/assets/css/base.css
 }
 .choco-doc-header h1 {
   ...
-  /* color: #fff; */
+/* color: #fff; */
   color: #fdf6f1;
   ...
 }
