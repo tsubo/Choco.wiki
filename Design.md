@@ -21,13 +21,13 @@ base.css
  */
 .choco-doc-header {
 /* background-color: #6f5499; */
-  background-color: #44210a;
+  background-color: #2b1506;
   ...
 }
 ...
 .choco-doc-header p {
 /* color: #cdbfe3; */
-  color: #bb5d1a;
+  color: #f9e8db;
   ...
 }
 ```
