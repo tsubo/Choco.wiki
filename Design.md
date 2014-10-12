@@ -69,8 +69,8 @@ webroot/assets/css/base.css
   background-repeat: no-repeat;
   background-position: center center;
   background-size: cover;
-  filter: brightness(0.7);
-  -webkit-filter: brightness(0.7);
+  filter: brightness(0.8);
+  -webkit-filter: brightness(0.8);
 }
 #home .choco-doc-header h1 {
   ...
