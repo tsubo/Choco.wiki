@@ -19,6 +19,8 @@ $app->get('/omikuji', function () use ($app){
   $colors = array('success', 'success', 'info', 'info', 'info', 'warning', 'danger');
   // ランダムにおみくじの結果を決める
   $index = array_rand($omikuji);
+  // babymetalの画像を取得
+  $babymetal = get_image('babymetal');
 
   // テンプレートに渡すパラメータ配列をセット
   $data = array(
@@ -28,6 +30,14 @@ $app->get('/omikuji', function () use ($app){
   // テンプレートを表示
   $app->render('page/omikuji.html.twig', $data);
 });
+
+function get_image($key) {
+  $url = "http://ajax.googleapis.com/ajax/services/search/images?q=${key}&v=1.0";
+  $json = json_decode(file_get_contents($url), true);
+  $results = $json['responseData']['results'];
+  $index = array_rand($results);
+  return $results[$index]['url'];
+}
 ```
 
 #### ②テンプレートでパラメータ変数を展開
@@ -41,7 +51,7 @@ page/omikuji.html.twig
   {% embed 'partial/doc_header.html.twig' %}
     {% block content %}
       <h1>おみくじ</h1>
-      <p class="lead">あなたの今日の運勢は？</p>
+      <p class="lead">あなたの今日の運勢をBABYMETALが占います。</p>
     {% endblock %}
   {% endembed %}
 {% endblock %}
@@ -52,6 +62,7 @@ page/omikuji.html.twig
       <div class="alert alert-{{ color }}">  <-- 'color'パラメータを展開（BootstrapのCSSで色を指定）
         <h2>{{ result }}です</h2>            <-- 'result'パラメータを展開（おみくじの結果を表示）
       </div>
+      <img class="img-responsive" src="{{ image }}">  <-- 'image'パラメータを展開（画像URL）
     {% endblock %}
   {% endembed %}
 {% endblock %}
