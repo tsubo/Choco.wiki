@@ -3,7 +3,7 @@ Chocoはフロントエンドのフレームワーク（HTML,CSS,JS）に [Boots
 Bootstrapは統一感のある様々なパーツがあります。詳細は [Bootstrap](http://getbootstrap.com/)のドキュメントをご参照ください。
 
 #### CSSファイル
-Choco固有のCSSは webroot/assets/css/base.css ファイルに記述します。
+作成するサイト固有のCSSは webroot/assets/css/base.css ファイルに記述します。
 ```
 webroot
 └── assets
