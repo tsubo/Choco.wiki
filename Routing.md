@@ -16,7 +16,7 @@ $app->get('/omikuji', function () use ($app){
   // おみくじの結果
   $omikuji = array('大吉', '中吉', '小吉', '吉', '末吉', '凶', '大凶');
   // おみくじ結果に対応する色
-  $colors = array('success', 'success', 'info', 'info', 'warning', 'warning', 'danger');
+  $colors = array('success', 'success', 'info', 'info', 'info', 'warning', 'danger');
   // ランダムにおみくじの結果を決める
   $index = array_rand($omikuji);
 
