@@ -56,3 +56,28 @@ view/page/index.html.twig
 {% endblock %}
 ```
 
+#### （例）トップページのドキュメントヘッダ背景を写真に変更
+webroot/assets/css/base.css
+```
+/*
+ * home
+ */
+#home .choco-doc-header {
+  ...
+  background-image: url("http://www.99hdwallpaper.com/valentines-day/wallpapers/chocolate-day-wallpaper-free-download.jpg");
+  ...
+  background-repeat: no-repeat;
+  background-position: center center;
+  background-size: cover;
+  filter: brightness(0.7);
+  -webkit-filter: brightness(0.7);
+}
+#home .choco-doc-header h1 {
+  ...
+  text-shadow: 1px 1px 20px #2b1506;
+}
+#home .choco-doc-header p {
+  ...
+  text-shadow: 2px 2px 20px #2b1506;
+}
+```
