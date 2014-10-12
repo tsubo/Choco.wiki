@@ -1,5 +1,6 @@
 - [Home](https://github.com/tsubo/Choco/wiki)
 - [Getting Started](https://github.com/tsubo/Choco/wiki/Getting-Started)
+- [Deployment](https://github.com/tsubo/Choco/wiki/Deployment)
 - Environment
  - [Component](https://github.com/tsubo/Choco/wiki/Component)
  - [Directory Structure](https://github.com/tsubo/Choco/wiki/Directory-Structure)
@@ -14,4 +15,3 @@
 - Customization
  - [Routing](https://github.com/tsubo/Choco/wiki/Routing)
  - [Debug](https://github.com/tsubo/Choco/wiki/Debug)
-- [Deployment](https://github.com/tsubo/Choco/wiki/Deployment)
