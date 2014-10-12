@@ -20,12 +20,14 @@ base.css
  * doc header
  */
 .choco-doc-header {
-  background-color: #6f5499;
+/* background-color: #6f5499; */
+  background-color: #44210a;
   ...
 }
 ...
 .choco-doc-header p {
-  color: #cdbfe3;
+/* color: #cdbfe3; */
+  color: #bb5d1a;
   ...
 }
 ```
