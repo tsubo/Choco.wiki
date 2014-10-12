@@ -14,7 +14,7 @@ webroot
 #### （例）ドキュメントヘッダの背景色を変更
 デフォルトでは紫色のドキュメントヘッダの色をCSSを編集してチョコレート色に変更します。文字の色も少し変えます。
 
-base.css
+webroot/assets/css/base.css
 ```
 /*
  * doc header
@@ -36,3 +36,23 @@ base.css
   ...
 }
 ```
+
+#### （例）トップページのボタンの色を変更
+トップページの "Download Choco" ボタンの色を水色から黄色に変更します。ここでは HTMLで、Bootstrapのボタン用に定義されている classを変更することで色を変えます。
+
+view/page/index.html.twig
+```
+{% block doc_header %}
+  {% embed 'partial/doc_header.html.twig' %}
+    {% block content %}
+      <h1 id="textillate">Choco CMS</h1>
+      ... 
+
+      <!-- ここで classを変更。btn-primary を btn-warningに変更 -->
+      <!-- <a class="btn btn-primary btn-lg animated shake" href="...">Download Choco</a> -->
+      <a class="btn btn-warning btn-lg animated shake" href="...">Download Choco</a>
+    {% endblock %}
+  {% endembed %}
+{% endblock %}
+```
+
