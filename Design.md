@@ -65,7 +65,6 @@ webroot/assets/css/base.css
 #home .choco-doc-header {
   ...
   background-image: url("http://www.99hdwallpaper.com/valentines-day/wallpapers/chocolate-day-wallpaper-free-download.jpg");
-  ...
   background-repeat: no-repeat;
   background-position: center center;
   background-size: cover;
