@@ -33,10 +33,20 @@ blog.schema.json
   "type": "object",
   "properties": {
     ...
+    "weather": {              <-- 天気を追加
+      "propertyOrder" : 14,   <-- 表示順
+      "type": "string",       <-- 文字列
+      "enum": [               <-- 選択式
+        "晴れ",
+        "くもり",
+        "雨",
+        "雪"
+      ]
+    },
     "category": {
       "propertyOrder" : 100,
       "type": "string",
-      "enum": [               <-- enumを配列形式で追加
+      "enum": [               <-- enum属性を配列形式で追加
         "ブログ",
         "お知らせ",
         "キャンペーン",
