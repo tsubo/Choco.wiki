@@ -29,12 +29,12 @@ JSON Shcema
   "properties": {
     "項目名1": {              <-- 項目名
       "propertyOrder" : 1,    <-- 表示順
-      "type": "integer"       <-- 項目のデータ型(boolean, integer, number, string)
+      "type": "string",       <-- 項目のデータ型(boolean, integer, number, string)
+      "format": "email"       <-- HTML5のInputタグのtype属性を指定可能
     },
     "項目名2": {
       "propertyOrder" : 2,
       "type": "string",
-      "format": "date",       <-- HTML5のInputタグのtype属性を指定可能
       "その他オプション": "オプションの値"  <-- 色々あるのでJson Editorのドキュメントを参照
     },
     ...
