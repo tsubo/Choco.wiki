@@ -25,7 +25,7 @@ JSON Shcema
 ```
 {
   "title": "スキーマ名",       <-- スキーマ名 
-  "type": "object",           <-- Chocoでは"object"で固定
+  "type": "object",           <-- objectで固定
   "properties": {
     "項目名1": {              <-- 項目名
       "propertyOrder" : 1,    <-- 表示順
