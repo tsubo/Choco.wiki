@@ -21,7 +21,7 @@ webroot/assets/css/base.css
  */
 .choco-doc-header {
 /* background-color: #6f5499; */
-  background-color: #2b1506;
+  background-color: #2d1802;
   ...
 }
 .choco-doc-header h1 {
@@ -73,10 +73,10 @@ webroot/assets/css/base.css
 }
 #home .choco-doc-header h1 {
   ...
-  text-shadow: 1px 1px 20px #2b1506;
+  text-shadow: 1px 1px 20px #2d1802;
 }
 #home .choco-doc-header p {
   ...
-  text-shadow: 2px 2px 20px #2b1506;
+  text-shadow: 2px 2px 20px #2d1802;
 }
 ```
