@@ -1,25 +1,25 @@
-Json Editor
+JSON Editor
 -----------
-Chocoの管理画面では[Json Editor](https://github.com/jdorn/json-editor)というJavascriptのライブラリを使っています。Json Schemaでデータ構造を指定することで、データ編集用のフォームを自動生成します。編集されたデータはJsonファイルとして保存されます。
+Chocoの管理画面では[JSON Editor](https://github.com/jdorn/json-editor)というJavascriptのライブラリを使っています。JSON Schemaでデータ構造を指定することで、データ編集用のフォームを自動生成します。編集されたデータはJSONファイルとして保存されます。
 
-![Json Editor](https://camo.githubusercontent.com/1d51dc68a789839e809d7546692359305dd726e8/68747470733a2f2f7261772e6769746875622e636f6d2f6a646f726e2f6a736f6e2d656469746f722f6d61737465722f6a736f6e656469746f722e706e67)
+![JSON Editor](https://camo.githubusercontent.com/1d51dc68a789839e809d7546692359305dd726e8/68747470733a2f2f7261772e6769746875622e636f6d2f6a646f726e2f6a736f6e2d656469746f722f6d61737465722f6a736f6e656469746f722e706e67)
 
 #### ディレクトリ構造
 ```
 .
 ├── schema
 │   ├── _SKELETON
-│   │   └── _SKELETON.schema.json    Json Schema雛形
-│   └── blog.schema.json             ブログのJson Schema
+│   │   └── _SKELETON.schema.json    JSON Schema雛形
+│   └── blog.schema.json             ブログのJSON Schema
 │
 └── data
-    └── blog.json                    ブログのJsonファイル
+    └── blog.json                    ブログのJSONファイル
 ```
 
 
-Json Shcema
+JSON Shcema
 -----------
-[Json Schema](http://json-schema.org/)とはJson形式でデータの構造を説明する為の書式です。Json Editor用のJson Schemaを変更することでブログのデータ項目の追加や変更、削除が行えます。また、Json Shcemaを追加することで、ブログ以外のJsonファイルを作成することができます。
+[JSON Schema](http://json-schema.org/)とはJSON形式でデータの構造を説明する為の書式です。JSON Editor用のJSON Schemaを変更することでブログのデータ項目の追加や変更、削除が行えます。また、JSON Shcemaを追加することで、ブログ以外のJSONファイルを作成することができます。
 
 #### ブログ入力項目の変更
 blog.schema.jsonを変更して、ブログの入力項目を変更します。
@@ -63,6 +63,7 @@ blog.schema.json
 }
 ```
 変更後に管理画面のブログ編集画面で確認。
+編集画面で全項目が表示されない場合は JSON Schemaの記述ミスがあると思われます。[JSON Schema syntax validation](https://json-schema-validator.herokuapp.com/syntax.jsp)でチェックしてみてください。
 
 
 
