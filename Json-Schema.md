@@ -35,6 +35,7 @@ JSON Shcema
       "propertyOrder" : 2,
       "type": "string",
       "format": "date",       <-- HTML5のInputタグのtype属性を指定可能
+      "その他オプション": "オプションの値"
     },
     ...
     "required": [    <-- 値が空でも画面に表示する項目を指定
