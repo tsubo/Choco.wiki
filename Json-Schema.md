@@ -1,3 +1,8 @@
+Json Editor
+-----------
+Chocoの管理画面では[Json Editor](https://github.com/jdorn/json-editor)というJavascriptのライブラリを使ってブログの編集画面を作成しています。
+![Json Editor](https://camo.githubusercontent.com/1d51dc68a789839e809d7546692359305dd726e8/68747470733a2f2f7261772e6769746875622e636f6d2f6a646f726e2f6a736f6e2d656469746f722f6d61737465722f6a736f6e656469746f722e706e67)
+
 Jsonファイル
 ---------
 Chocoではブログの様な管理画面から登録できるデータをjsonファイルとして格納しています。jsonファイルは dataディレクトリに格納されます。ブログのjsonファイルは data/blog.jsonとなります。このファイルは管理画面でブログを編集すると自動的に更新されます。中身は単なるjsonファイルですがエディタで編集しないで、管理画面をご利用ください。
