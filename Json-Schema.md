@@ -19,7 +19,7 @@ Chocoの管理画面では[JSON Editor](https://github.com/jdorn/json-editor)と
 
 JSON Shcema
 -----------
-[JSON Schema](http://json-schema.org/)とはJSON形式でデータの構造を説明する為の書式です。JSON Editor用のJSON Schemaを変更することでブログのデータ項目の追加や変更、削除が行えます。また、JSON Shcemaを追加することで、ブログ以外のJSONファイルを作成することができます。
+[JSON Schema](http://json-schema.org/)とはJSON形式でデータの構造を説明する為の書式です。JSON EditorのJSON Schemaを変更することでブログのデータ項目の追加や変更、削除が行えます。また、JSON Shcemaを追加することで、ブログ以外のJSONファイルを作成することができます。
 
 #### ブログ入力項目の変更
 ここでは、blog.schema.jsonを変更してブログの入力項目を変更する方法をご紹介します。
