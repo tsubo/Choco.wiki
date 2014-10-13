@@ -6,6 +6,7 @@ Chocoの管理画面では[Json Editor](https://github.com/jdorn/json-editor)と
 
 #### ディレクトリ構造
 ```
+.
 ├── schema
 │   ├── _SKELETON
 │   │   └── _SKELETON.schema.json    Json Schema雛形
