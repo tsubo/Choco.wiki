@@ -74,7 +74,7 @@ blog.schema.json
     "category": {
       "propertyOrder" : 100,
       "type": "string",       <-- 末尾にカンマの追加を忘れずに
-      "enum": [               <-- 選択式
+      "enum": [               <-- 選択式にする為に追加
         "ブログ",
         "お知らせ",
         "キャンペーン",
