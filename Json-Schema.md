@@ -93,5 +93,9 @@ blog.schema.json
 変更後に管理画面のブログ編集画面で確認。  
 編集画面で全項目が表示されない場合は JSON Schemaの記述ミスがあると思われます。[JSON Schema syntax validation](https://json-schema-validator.herokuapp.com/syntax.jsp)でチェックしてみてください。
 
+JSON Schemaの追加例
+------------------
+ここでは、JSON Schemaを追加して管理画面から料理のレシピを追加できるようにする方法をご紹介します。
 
+Coming Soon...
 
