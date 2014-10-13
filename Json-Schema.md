@@ -21,7 +21,7 @@ JSON Shcema
 -----------
 [JSON Schema](http://json-schema.org/)とはJSON形式でデータの構造を説明する為の書式です。JSON EditorのJSON Schemaを変更することでブログのデータ項目の追加や変更、削除が行えます。また、JSON Shcemaを追加することで、ブログ以外のJSONファイルを作成することができます。
 
-#### JSON Shemaの書き方
+#### JSON Editorの Shcemaの書き方
 ```
 {
   "title": "スキーマ名",       <-- スキーマ名 
@@ -46,6 +46,7 @@ JSON Shcema
   }
 }
 ```
+詳細は [JSON Editor](https://github.com/jdorn/json-editor)のドキュメントをご参照ください。
 
 ブログ入力項目の変更例
 --------------------
