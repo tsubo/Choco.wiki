@@ -18,6 +18,6 @@ Chocoの管理画面では[Json Editor](https://github.com/jdorn/json-editor)と
 
 Json Shcema
 -----------
-Json Shemaを変更することでデータ項目の追加や変更、削除が行えます。また、Json Shcemaを追加することで、ブログ以外にもJsonファイルを作成することが可能です。
+Json Shemaを変更することでデータ項目の追加や変更、削除が行えます。また、Json Shcemaを追加することで、ブログ以外にもJsonファイルを作成することができます。
 
 
