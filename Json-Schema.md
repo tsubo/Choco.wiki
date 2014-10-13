@@ -45,7 +45,7 @@ blog.schema.json
     },
     "category": {
       "propertyOrder" : 100,
-      "type": "string",
+      "type": "string",       <-- 末尾にカンマの追加を忘れずに
       "enum": [               <-- enum属性を配列形式で追加
         "ブログ",
         "お知らせ",
