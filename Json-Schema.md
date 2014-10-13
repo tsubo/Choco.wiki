@@ -1,6 +1,6 @@
 JSON Editor
 -----------
-Chocoの管理画面では[JSON Editor](https://github.com/jdorn/json-editor)というJavascriptのライブラリを使っています。JSON Schemaでデータ構造を指定することで、データ編集用のフォームを自動生成します。編集されたデータはJSONファイルとして保存されます。
+Chocoの管理画面では[JSON Editor](https://github.com/jdorn/json-editor)というJavascriptのライブラリを使っています。JSON Schemaでデータ構造を定義することで、データ編集用のフォームを自動生成します。編集されたデータはJSONファイルとして保存されます。
 
 ![JSON Editor](https://camo.githubusercontent.com/1d51dc68a789839e809d7546692359305dd726e8/68747470733a2f2f7261772e6769746875622e636f6d2f6a646f726e2f6a736f6e2d656469746f722f6d61737465722f6a736f6e656469746f722e706e67)
 
