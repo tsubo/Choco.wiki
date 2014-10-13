@@ -21,4 +21,32 @@ Json Shcema
 -----------
 [Json Schema](http://json-schema.org/)とはJson形式でデータの構造を説明する為の書式です。Json Editor用のJson Schemaを変更することでブログのデータ項目の追加や変更、削除が行えます。また、Json Shcemaを追加することで、ブログ以外のJsonファイルを作成することができます。
 
+#### ブログ入力項目の変更
+blog.schema.jsonを変更して、ブログの入力項目を変更します。
+* 天気を入力する項目を追加
+* カテゴリを文字列入力から選択式に変更
+
+blog.schema.json
+```
+{
+  "title": "blog",
+  "type": "object",
+  "properties": {
+    ...
+    "category": {
+      "propertyOrder" : 100,
+      "type": "string",
+      "enum": [               <-- enumを配列形式で追加
+        "ブログ",
+        "お知らせ",
+        "キャンペーン",
+        "イベント"
+      ]
+    },
+    ...
+  }
+}
+```
+
+
 
