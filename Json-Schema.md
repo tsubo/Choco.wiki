@@ -1,8 +1,19 @@
 Json Editor
 -----------
-Chocoの管理画面では[Json Editor](https://github.com/jdorn/json-editor)というJavascriptのライブラリを使っています。Json Schemaでデータ構造を指定することで、編集画面を自動生成します。
+Chocoの管理画面では[Json Editor](https://github.com/jdorn/json-editor)というJavascriptのライブラリを使っています。Json Schemaでデータ構造を指定することで、データ編集用のフォームを自動生成します。
 
 ![Json Editor](https://camo.githubusercontent.com/1d51dc68a789839e809d7546692359305dd726e8/68747470733a2f2f7261772e6769746875622e636f6d2f6a646f726e2f6a736f6e2d656469746f722f6d61737465722f6a736f6e656469746f722e706e67)
+
+ディレクトリ構造
+```
+├── schema
+│   ├── _SKELETON
+│   │   └── _SKELETON.schema.json    Json Schema雛形
+│   └── blog.schema.json             ブログのJson Schema
+│
+└── data
+    └── blog.json                    ブログのJsonデータ
+```
 
 Jsonファイル
 ---------
