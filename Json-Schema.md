@@ -21,6 +21,31 @@ JSON Shcema
 -----------
 [JSON Schema](http://json-schema.org/)とはJSON形式でデータの構造を説明する為の書式です。JSON EditorのJSON Schemaを変更することでブログのデータ項目の追加や変更、削除が行えます。また、JSON Shcemaを追加することで、ブログ以外のJSONファイルを作成することができます。
 
+#### JSON Shemaの書き方
+```
+{
+  "title": "スキーマ名",       <-- スキーマ名 
+  "type": "object",           <-- Chocoでは"object"で固定
+  "properties": {
+    "項目名1": {              <-- 項目名
+      "propertyOrder" : 1,    <-- 表示順
+      "type": "integer"       <-- 項目のデータ型(boolean, integer, number, string)
+    },
+    "項目名2": {
+      "propertyOrder" : 2,
+      "type": "string",
+      "format": "date",       <-- HTML5のInputタグのtype属性を指定可能
+    },
+    ...
+    "required": [    <-- 値が空でも画面に表示する項目を指定
+      "項目名1",          つまり全項目をここに列挙する
+      "項目名2"           ※必須入力という訳では無いので注意
+      ...
+    ]
+  }
+}
+
+
 #### ブログ入力項目の変更
 ここでは、blog.schema.jsonを変更してブログの入力項目を変更する方法をご紹介します。
 * 天気を入力する項目を追加
@@ -34,7 +59,7 @@ blog.schema.json
   "properties": {
     ...
     "weather": {              <-- 天気を追加
-      "propertyOrder" : 14,   <-- 表示順
+      "propertyOrder" : 14,
       "type": "string",       <-- 文字列
       "enum": [               <-- 選択式
         "晴れ",
@@ -46,7 +71,7 @@ blog.schema.json
     "category": {
       "propertyOrder" : 100,
       "type": "string",       <-- 末尾にカンマの追加を忘れずに
-      "enum": [               <-- enum属性を配列形式で追加
+      "enum": [               <-- 選択式
         "ブログ",
         "お知らせ",
         "キャンペーン",
@@ -54,9 +79,8 @@ blog.schema.json
       ]
     },
     ...
-    "required": [    <-- 値が空でも画面に表示する項目を指定
-      ...                つまり全項目をここに列挙する
-      ...                ※必須入力という訳では無いので注意
+    "required": [
+      ...
       "weather",     <-- weatherを追加 
       ...
     ]
