@@ -1,6 +1,7 @@
 Json Editor
 -----------
-Chocoの管理画面では[Json Editor](https://github.com/jdorn/json-editor)というJavascriptのライブラリを使ってブログの編集画面を作成しています。
+Chocoの管理画面では[Json Editor](https://github.com/jdorn/json-editor)というJavascriptのライブラリを使ってブログの編集画面を生成しています。
+
 ![Json Editor](https://camo.githubusercontent.com/1d51dc68a789839e809d7546692359305dd726e8/68747470733a2f2f7261772e6769746875622e636f6d2f6a646f726e2f6a736f6e2d656469746f722f6d61737465722f6a736f6e656469746f722e706e67)
 
 Jsonファイル
