@@ -120,7 +120,7 @@ controller/routing.phpに configの初期値設定処理と以下の3つのRouti
 メソッド|URL                     |内容
 -------|------------------------|--------------------
 GET    | /recipe                | レシピ一覧の表示
-GET    | /recipe/:id            | レシピ詳細内容の表示
+GET    | /recipe/:id            | レシピ内容の表示
 GET    | /recipe/:filter/:value | categoryやtagで絞ったレシピ一覧の表示
 
 controller/routing.php
@@ -222,7 +222,7 @@ $app->get('/recipe', function() use ($app, $config) {
 ```
 
 #### ⑧レシピページを作成
-Routing処理から呼び出している、レシピ一覧画面とレシピ詳細画面を作成します。
+Routing処理から呼び出している、レシピ一覧とレシピ内容のページを作成します。
 
 * view/pageディレクトリにrecipeディレクトリを作成
 * index.html.twigと post.html.twigを作成
