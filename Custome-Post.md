@@ -232,6 +232,18 @@ view
         └── post.html.twig
 ```
 
-
-
 #### ⑨メニューにレシピを作成
+view/partial/header.html.twig
+```
+...
+<ul class="nav navbar-nav">
+  {# Menu Item #}
+  ...
+  <li class="{{resource_uri starts with '/recipe' ? 'active'}}"><a href="{{siteUrl('recipe')}}">Recipe</a></li>
+
+  {# ----- MENU ITEM SKELETON -----
+  <li class="{{resource_uri == '__PATH__' ? 'active'}}"><a href="{{siteUrl('__PATH__')}}">__MENU_TITLE__</a></li>
+   -------------------------------- #}
+</ul>
+...
+```
