@@ -141,8 +141,6 @@ if (isset($config['recipe'])) {
  * recip.json ファイルを読み込み
  * :filterの値が:valueであるデータを抽出、ページングして
  * recipe/index.html.twigに表示する
- *
- * このRoutingは categoryやtagを指定した検索に使用する
  */
 $app->get('/recipe/:filter/:value', function($filter, $value) use ($app, $config) {
   // REQUESTからpageパラメータを取得
