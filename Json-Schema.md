@@ -84,20 +84,20 @@ JSON Schemaの追加例
 ------------------
 ここでは、JSON Schemaを追加して管理画面から料理のレシピを追加してページに表示する方法をご紹介します。
 
-#### ①schemaディレクトリに移動
-#### ②雛形ファイルをコピーして新しいSchemaファイルを作成
-_SKELETONディレクトリにある_SKELETON.schmea.jsonファイルをコピーして recipe.schema.jsonファイルを作成します。
+#### ①雛形ファイルをコピーして新しいSchemaファイルを作成
+schemaディレクトリに移動して_SKELETONディレクトリにある_SKELETON.schmea.jsonファイルをコピーし、recipe.schema.jsonファイルを作成します。
 ```
+cd schema
 cp _SKELETON/_SKELETON.schema.json recipe.schema.json
 ```
 
-#### ③管理画面でrecipeを確認
+#### ②管理画面でrecipeを確認
 この段階で管理画面左にあるデータメニューにrecipeが表示されます。
 recipeメニューをクリックすると、データ一覧がまだ１件もデータが無い状態で表示されます。
 
 データ一覧画面で'New'ボタンをクリックするとレシピの編集画面が表示されます。この段階では雛形のSchemaに定義してあるsome_property1, some_property2という入力項目がありますし、見出しも'skeleton'になっています。まだ、データは入力しないでください。
 
-#### ④Schemaファイルを編集
+#### ③Schemaファイルを編集
 雛形からコピーした recipe.schema.jsonをレシピ様に修正します。
 * title を変更
 * some_property1, some_property2を削除
@@ -161,10 +161,10 @@ id, title, category, tag, status, update_at, created_at
 変更後に管理画面のレシピ編集画面で確認します。新しく追加した項目が表示されるはずです。
 もし、編集画面で全項目が表示されない場合は JSON Schemaの記述ミスがあると思われます。[JSON Schema syntax validation](https://json-schema-validator.herokuapp.com/syntax.jsp)でチェックしてください。
 
-#### ⑤レシピの画像保存領域を作成
-#### ⑥管理画面でレシピを入力
-#### ⑦Routing処理を追加
-#### ⑧レシピページを作成
-#### ⑨メニューにレシピを作成
+#### ④レシピの画像保存領域を作成
+#### ⑤管理画面でレシピを入力
+#### ⑥Routing処理を追加
+#### ⑦レシピページを作成
+#### ⑧メニューにレシピを作成
 
 
