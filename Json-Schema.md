@@ -132,7 +132,7 @@ recipeメニューをクリックすると、データ一覧がまだ１件も�
     "概要": {
       "propertyOrder" : 11,
       "type": "string",
-      "format": "html",        <-- HTMLを入力する項目
+      "format": "html",        <-- HTMLを入力
       "options": {
         "wysiwyg": true        <-- WYSIWYGエディタを使う
       },
