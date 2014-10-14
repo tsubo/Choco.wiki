@@ -117,9 +117,60 @@ recipeメニューをクリックすると、データ一覧がまだ１件も�
 * 以下の項目を追加  
   写真、概要、材料、手順
 
+```
+{
+  "title": "レシピ",            <-- titleを変更
+  "type": "object",
+  "properties": {
+    "id": {...},
+    "title": {...},
+    "写真": {
+      "propertyOrder" : 10,
+      "type": "string",
+      "minLength": 1           <-- 1文字以上入力（必須入力）
+    },
+    "概要": {
+      "propertyOrder" : 11,
+      "type": "string"
+      "format": "html",        <-- HTMLを入力する項目
+      "options": {
+        "wysiwyg": true        <-- WYSIWYGエディタを使う
+      },
+      "minLength": 1
+    },
+    "材料": {
+      "propertyOrder" : 11,
+      "type": "string"
+      "format": "html",
+      "options": {
+        "wysiwyg": true
+      },
+      "minLength": 1
+    },
+    "手順": {
+      "propertyOrder" : 11,
+      "type": "string"
+      "format": "html",
+      "options": {
+        "wysiwyg": true
+      },
+      "minLength": 1
+    },
+    "category": {
+      "propertyOrder" : 100,
+      "type": "string",
+      "enum": ["肉", "魚", "野菜", "たまご", "ご飯", "麺", "パン", "スープ", "デザート"]
+    },
+    "tag": {...},
+    "status": {...},
+    "updated_at": {...},
+    "created_at": {...}
+  }
+}
+```
+
 #### ⑤管理画面でデータを入力
 #### ⑥Routing処理を追加
 #### ⑥レシピページを作成
-
 
 
