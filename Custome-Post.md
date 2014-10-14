@@ -138,8 +138,7 @@ if (isset($config['recipe'])) {
 
 /*
  * GETメソッドで /recipe/:filter/:value がリスエストされたら
- * recipe.json ファイルを読み込み
- * :filterの値が:valueであるデータを抽出、ページングして
+ * recipe.json ファイルを読み込み、:filterと:valueで抽出して
  * recipe/index.html.twigに表示する
  */
 $app->get('/recipe/:filter/:value', function($filter, $value) use ($app, $config) {
@@ -151,6 +150,7 @@ $app->get('/recipe/:filter/:value', function($filter, $value) use ($app, $config
   $json = new JsonFile(DATA_PATH . '/recipe.json');
   // 新しいデータを上に表示する為、並べ替え
   $json->reverse();
+
   // JSONデータからページネーションオブジェクトを取得
   // status が'公開'の物でかつ :filterの値が:valueの物を抽出
   // configで指定された件数分、ページを指定して取得
@@ -191,7 +191,7 @@ $app->get('/recipe/:id', function($id) use ($app) {
 
 /*
  * GETメソッドで /recipe がリスエストされたら
- * recipe.json ファイルを読み込み、レシピ一覧をページングして
+ * recipe.json ファイルを読み込み
  * recipe/index.html.twigに表示する
  */
 $app->get('/recipe', function() use ($app, $config) {
@@ -203,8 +203,10 @@ $app->get('/recipe', function() use ($app, $config) {
   $json = new JsonFile(DATA_PATH . '/recipe.json');
   // 新しいデータを上に表示する為、並べ替え
   $json->reverse();
+
   // JSONデータからページネーションオブジェクトを取得
-  // status が'公開'の物をconfigで指定された件数分、ページを指定して取得
+  // status が'公開'の物を抽出
+  // configで指定された件数分、ページを指定して取得
   $pagenation = $json->getPagination($page, $config['recipe']['limit_per_page'], function($data) {
     return ($data['status'] === '公開') ? true : false;
   });
