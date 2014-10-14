@@ -162,6 +162,14 @@ id, title, category, tag, status, update_at, created_at
 もし、編集画面で全項目が表示されない場合は JSON Schemaの記述ミスがあると思われます。[JSON Schema syntax validation](https://json-schema-validator.herokuapp.com/syntax.jsp)でチェックしてください。
 
 #### ④レシピの画像保存領域を作成
+webroot/imgディレクトリに移動して、recipeディレクトリを作成します。
+```
+cd webroot/img
+mkdir recipe
+```
+この段階で管理画面左にある画像メニューにrecipeが表示されます。
+recipeメニューをクリックすると、画像一覧がまだ１件も画像が無い状態で表示されます。この画面でレシピの写真をアップロードすることができます。
+
 #### ⑤管理画面でレシピを入力
 #### ⑥Routing処理を追加
 #### ⑦レシピページを作成
