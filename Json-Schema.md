@@ -99,11 +99,13 @@ JSON Schemaの追加例
 
 #### ①schemaディレクトリに移動
 #### ②雛形ファイルをコピーして新しいSchemaファイルを作成
+```
+cp _SKELETON/_SKELETON.schema.json recipe.schema.json
+```
 #### ③Schemaファイルを編集
 #### ④管理画面でデータを入力
 #### ⑤Routing処理を追加
 #### ⑥レシピページを作成
-
 
 
 
