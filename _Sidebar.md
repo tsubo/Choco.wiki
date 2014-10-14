@@ -15,5 +15,7 @@
 - Customization
  - [Routing](https://github.com/tsubo/Choco/wiki/Routing)
  - [Json Schema](https://github.com/tsubo/Choco/wiki/Json-Schema)
+ - [Custom Field](https://github.com/tsubo/Choco/wiki/Custome-Field)
+ - [Custom Post](https://github.com/tsubo/Choco/wiki/Custome-Post)
  - Form
  - [Debug](https://github.com/tsubo/Choco/wiki/Debug)
