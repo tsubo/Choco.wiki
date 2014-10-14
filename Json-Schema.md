@@ -140,7 +140,7 @@ recipeメニューをクリックすると、データ一覧がまだ１件も�
     },
     "材料": {
       "propertyOrder" : 11,
-      "type": "string"
+      "type": "string",
       "format": "html",
       "options": {
         "wysiwyg": true
@@ -149,7 +149,7 @@ recipeメニューをクリックすると、データ一覧がまだ１件も�
     },
     "手順": {
       "propertyOrder" : 11,
-      "type": "string"
+      "type": "string",
       "format": "html",
       "options": {
         "wysiwyg": true
