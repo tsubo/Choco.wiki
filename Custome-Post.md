@@ -157,6 +157,8 @@ $app->get('/recipe/:filter/:value', function($filter, $value) use ($app, $config
   $pagination = $json->getPagination($page, $config['recipe']['limit_per_page'], function($data) use ($filter, $value){
     return ($data['status'] === '公開' && $data[$filter] === $value) ? true : false;
   });
+
+  // テンプレートに渡すパレメータ配列をセット
   $data = array(
     'pagination' => $pagination,
     'filter' => array(
@@ -164,8 +166,9 @@ $app->get('/recipe/:filter/:value', function($filter, $value) use ($app, $config
       'value' => $value
     )
   );
+  // テンプレートを表示
   $app->render('page/recipe/index.html.twig', $data);
-})->name('recipe_list_filter');
+})->name('recipe_list_filter');  // SlimのRoute Name機能で'/recipe/:filter/:value'に'recipe_list_filter'と言う名前を割り当て
 
 /*
  * GETメソッドで /recipe/:id がリスエストされたら
