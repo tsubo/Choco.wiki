@@ -158,7 +158,7 @@ recipeメニューをクリックすると、データ一覧がまだ１件も�
 ※Chocoでは以下の項目は管理画面で使用している為、必須となります。削除しないでください。  
 id, title, category, tag, status, update_at, created_at
 
-変更後に管理画面のレシピ編集画面で確認します。新しく追加した項目が表示されるはずです。  
+変更後に管理画面のレシピ編集画面で確認します。新しく追加した項目が表示されるはずです。
 もし、編集画面で全項目が表示されない場合は JSON Schemaの記述ミスがあると思われます。[JSON Schema syntax validation](https://json-schema-validator.herokuapp.com/syntax.jsp)でチェックしてみてください。
 
 #### ⑤レシピ用の画像保存領域を作成
