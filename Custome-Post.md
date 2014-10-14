@@ -221,4 +221,17 @@ $app->get('/recipe', function() use ($app, $config) {
 ```
 
 #### ⑧レシピページを作成
+* view/pageディレクトリにrecipeディレクトリを作成
+* index.html.twigと post.html.twigを作成
+
+```
+view
+└── page
+    └── recipe
+        ├── index.html.twig
+        └── post.html.twig
+```
+
+
+
 #### ⑨メニューにレシピを作成
