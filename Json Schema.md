@@ -42,5 +42,5 @@ JSON Shcema
 ```
 詳細は [JSON Editor](https://github.com/jdorn/json-editor)のドキュメントをご参照ください。
 
-JSON Schemaの変更例は[こちら]()
-JSON Schemaの追加例は[こちら]()
+##### JSON Schemaの変更例は[こちら](https://github.com/tsubo/Choco/wiki/Custome-Field)
+##### JSON Schemaの追加例は[こちら](https://github.com/tsubo/Choco/wiki/Custome-Post)
