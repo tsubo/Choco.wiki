@@ -385,4 +385,4 @@ view/partial/header.html.twig
 #### ⑩動作確認
 メニューからレシピ一覧を表示して動作確認を行います。レシピ内容の表示やサイドバーからカテゴリやタグで絞ったレシピ一覧も表示できます。
 
-今回のサンプルでよく分からなかった所は [Slim Framework](http://www.slimframework.com/)や[Twigテンプレート](http://twig.sensiolabs.org/)、[JSON Editor](https://github.com/jdorn/json-editor)のサイトで確認してみてください。
+今回のサンプルでよく分からなかった所は [Slim Framework](http://www.slimframework.com/)や[Twigテンプレート](http://twig.sensiolabs.org/)、[Bootstrap](http://getbootstrap.com/)、[JSON Editor](https://github.com/jdorn/json-editor)のサイトで確認してみてください。
