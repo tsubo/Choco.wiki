@@ -367,6 +367,8 @@ post.html.twig
 ```
 
 #### ⑨メニューにレシピを作成
+サイトのメニューにレシピ一覧へのリンクを作成します。
+
 view/partial/header.html.twig
 ```
 ...
