@@ -138,7 +138,7 @@ if (isset($config['recipe'])) {
 
 /*
  * GETメソッドで /recipe/:filter/:value がリスエストされたら
- * recip.json ファイルを読み込み
+ * recipe.json ファイルを読み込み
  * :filterの値が:valueであるデータを抽出、ページングして
  * recipe/index.html.twigに表示する
  */
@@ -172,7 +172,7 @@ $app->get('/recipe/:filter/:value', function($filter, $value) use ($app, $config
 
 /*
  * GETメソッドで /recipe/:id がリスエストされたら
- * recip.json ファイルを読み込み、:idに対応するデータを抽出して
+ * recipe.json ファイルを読み込み、:idに対応するデータを抽出して
  * recipe/post.html.twigに表示する
  */
 $app->get('/recipe/:id', function($id) use ($app) {
@@ -191,7 +191,7 @@ $app->get('/recipe/:id', function($id) use ($app) {
 
 /*
  * GETメソッドで /recipe がリスエストされたら
- * recip.json ファイルを読み込み、レシピ一覧をページングして
+ * recipe.json ファイルを読み込み、レシピ一覧をページングして
  * recipe/index.html.twigに表示する
  */
 $app->get('/recipe', function() use ($app, $config) {
