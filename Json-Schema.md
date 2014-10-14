@@ -108,6 +108,8 @@ cp _SKELETON/_SKELETON.schema.json recipe.schema.json
 この段階で管理画面左にあるデータメニューにrecipeが表示されます。
 recipeメニューをクリックすると、データ一覧がまだ１件もデータが無い状態で表示されます。
 
+データ一覧画面で'New'ボタンをクリックするとレシピの入力画面が表示されます。この段階では雛形のSchemaに定義してあるsome_property1, some_property2という入力項目があります。見出しも'skeleton'になっているはずです。
+
 #### ④Schemaファイルを編集
 #### ⑤管理画面でデータを入力
 #### ⑥Routing処理を追加
