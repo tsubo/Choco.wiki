@@ -111,6 +111,7 @@ recipeメニューをクリックすると、データ一覧がまだ１件も�
 材料  |string | 材料をHTMLで記入
 手順  |string | 手順をHTMLで記入
 
+recipe.schema.json
 ```
 {
   "title": "レシピ",            <-- titleを変更
