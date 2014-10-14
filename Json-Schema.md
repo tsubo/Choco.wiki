@@ -78,7 +78,7 @@ blog.schema.json
 }
 ```
 変更後に管理画面のブログ編集画面で確認します。  
-もし、編集画面で全項目が表示されない場合は JSON Schemaの記述ミスがあると思われます。[JSON Schema syntax validation](https://json-schema-validator.herokuapp.com/syntax.jsp)でチェックしてみてください。
+もし、編集画面で全項目が表示されない場合は JSON Schemaの記述ミスがあると思われます。[JSON Schema syntax validation](https://json-schema-validator.herokuapp.com/syntax.jsp)でチェックしてください。
 
 JSON Schemaの追加例
 ------------------
@@ -159,7 +159,7 @@ recipeメニューをクリックすると、データ一覧がまだ１件も�
 id, title, category, tag, status, update_at, created_at
 
 変更後に管理画面のレシピ編集画面で確認します。新しく追加した項目が表示されるはずです。
-もし、編集画面で全項目が表示されない場合は JSON Schemaの記述ミスがあると思われます。[JSON Schema syntax validation](https://json-schema-validator.herokuapp.com/syntax.jsp)でチェックしてみてください。
+もし、編集画面で全項目が表示されない場合は JSON Schemaの記述ミスがあると思われます。[JSON Schema syntax validation](https://json-schema-validator.herokuapp.com/syntax.jsp)でチェックしてください。
 
 #### ⑤レシピ用の画像保存領域を作成
 #### ⑥管理画面でレシピを入力
