@@ -232,6 +232,82 @@ view
         └── post.html.twig
 ```
 
+index.html.twig
+```
+{% extends "layout/base.html.twig" %}
+
+{% block page_title %}レシピ{% endblock %}
+{% block body_id %}recipe-list{% endblock %}
+
+{#--------------------
+ # document header
+ #--------------------#}
+{% block doc_header %}
+  {% embed 'partial/doc_header.html.twig' %}
+    {% block content %}
+    <h1>レシピ</h1>
+      <p class="lead">
+        {% if filter %}
+          {{filter.type|capitalize}}: {{filter.value}}
+        {% else %}
+          我が家の健康レシピ
+        {% endif %}
+      </p>
+    {% endblock %}
+  {% endembed %}
+{% endblock %} {# dec_header #}
+
+{% block layout %}
+  {% embed 'layout/8-4.html.twig' %}
+    {#--------------------
+     # content
+     #--------------------#}
+    {% block content %}
+      {% for post in pagination %}
+        <div class="row recipe-row">
+          <div class="col-md-4">
+            <img class="img-responsive img-thumbnail" src="{{post['写真']}}" alt="{{post.title}}">
+          </div>
+          <div class="col-md-8">
+            {# title #}
+            <h2><a href="{{ urlFor('recipe_post', {'id': post.id}) }}">{{post.title}}</a></h2>
+
+            {# body #}
+            <p>{{post['概要']|raw}}</p>
+
+            {# meta info #}
+            {% include 'partial/blog/post_meta.html.twig' with {'url_name': 'recipe_list_filter'} %}
+          </div>
+        </div>
+        <hr>
+      {% endfor %}
+
+      {% if filter is defined %}
+        {% include 'partial/pagination.html.twig' with {
+          'pager': pagination.getPaginationData,
+          'url': urlFor('recipe_list_filter', {'filter': filter.type, 'value': filter.value})
+        } %}
+      {% else %}
+        {% include 'partial/pagination.html.twig' with {
+          'pager': pagination.getPaginationData,
+          'url': siteUrl('/recipe')
+        } %}
+      {% endif %}
+    {% endblock %} {# content #}
+
+    {#--------------------
+     # sidebar
+     #--------------------#}
+    {% block sidebar %}
+      {% include 'partial/blog/sidebar_post.html.twig' with {
+        'data_name': 'recipe',
+        'url_name': 'recipe_list_filter'
+      } %}
+    {% endblock %}
+  {% endembed %}
+{% endblock %} {# layout #}
+```
+
 #### ⑨メニューにレシピを作成
 view/partial/header.html.twig
 ```
