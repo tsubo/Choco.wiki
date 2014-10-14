@@ -103,13 +103,14 @@ _SKELETONディレクトリにある_SKELETON.schmea.jsonファイルをコピ�
 ```
 cp _SKELETON/_SKELETON.schema.json recipe.schema.json
 ```
+
+#### ③管理画面でrecipeを確認
 この段階で管理画面左にあるデータメニューにrecipeが表示されます。
 recipeメニューをクリックすると、データ一覧がまだ１件もデータが無い状態で表示されます。
 
-
-#### ③Schemaファイルを編集
-#### ④管理画面でデータを入力
-#### ⑤Routing処理を追加
+#### ④Schemaファイルを編集
+#### ⑤管理画面でデータを入力
+#### ⑥Routing処理を追加
 #### ⑥レシピページを作成
 
 
