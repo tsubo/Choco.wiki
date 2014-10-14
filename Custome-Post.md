@@ -159,7 +159,7 @@ $app->get('/recipe/:filter/:value', function($filter, $value) use ($app, $config
     return ($data['status'] === '公開' && $data[$filter] === $value) ? true : false;
   });
 
-  // テンプレートに渡すパレメータ配列をセット
+  // テンプレートに渡すパラメータ配列をセット
   $data = array(
     'pagination' => $pagination,
     'filter' => array(
@@ -182,7 +182,7 @@ $app->get('/recipe/:id', function($id) use ($app) {
   // :id に対応するデータを抽出
   $post = $json->find($id);
 
-  // テンプレートに渡すパレメータ配列をセット
+  // テンプレートに渡すパラメータ配列をセット
   $data = array(
     'post' => $post
   );
@@ -212,7 +212,7 @@ $app->get('/recipe', function() use ($app, $config) {
     return ($data['status'] === '公開') ? true : false;
   });
 
-  // テンプレートに渡すパレメータ配列をセット
+  // テンプレートに渡すパラメータ配列をセット
   $data = array(
     'pagination' => $pagination
   );
