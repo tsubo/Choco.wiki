@@ -38,7 +38,7 @@ recipe.schema.json
     "id": {...},
     "title": {...},
     "写真": {
-      "propertyOrder" : 10,
+      "propertyOrder" : 10,    <-- 表示順
       "type": "string",
       "minLength": 1           <-- 1文字以上入力（必須入力）
     },
@@ -52,7 +52,7 @@ recipe.schema.json
       "minLength": 1
     },
     "材料": {
-      "propertyOrder" : 11,
+      "propertyOrder" : 12,
       "type": "string",
       "format": "html",
       "options": {
@@ -61,7 +61,7 @@ recipe.schema.json
       "minLength": 1
     },
     "手順": {
-      "propertyOrder" : 11,
+      "propertyOrder" : 13,
       "type": "string",
       "format": "html",
       "options": {
