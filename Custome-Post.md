@@ -115,11 +115,12 @@ $config['recipe'] = array(
 
 #### ⑦Routing処理を追加
 configの初期値設定処理と以下の3つのRouting処理を controller/routing.phpに追加。
+
 メソッド|URL                     |内容
 -------|------------------------|--------------------
-GET    | /recipe                | レシピ一覧
-GET    | /recipe/:id            | レシピの詳細内容表示
-GET    | /recipe/:filter/:value | categoryやtagで絞ったレシピ一覧
+GET    | /recipe                | レシピ一覧の表示
+GET    | /recipe/:id            | レシピ詳細内容の表示
+GET    | /recipe/:filter/:value | categoryやtagで絞ったレシピ一覧の表示
 
 controller/routing.php
 ```
