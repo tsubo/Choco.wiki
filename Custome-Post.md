@@ -13,7 +13,7 @@ cp _SKELETON/_SKELETON.schema.json recipe.schema.json
 この段階で管理画面左にあるデータメニューにrecipeが表示されます。
 recipeメニューをクリックすると、データ一覧がまだ１件もデータが無い状態で表示されます。
 
-データ一覧画面で'New'ボタンをクリックするとレシピの編集画面が表示されます。この段階では雛形のSchemaに定義してあるsome_property1, some_property2という入力項目がありますし、見出しも'skeleton'になっています。まだ、データは入力しないでください。
+データ一覧画面で'New'ボタンをクリックするとレシピの編集画面が表示されます。この段階では雛形のSchemaに定義してあるsome_property1, some_property2という入力項目が表示されています。見出しも'skeleton'になっています。まだ、データは入力しないでください。
 
 #### ③Schemaファイルを編集
 雛形からコピーした recipe.schema.jsonをレシピ様に修正します。
