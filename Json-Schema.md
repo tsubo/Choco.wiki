@@ -99,6 +99,7 @@ JSON Schemaの追加例
 
 #### ①schemaディレクトリに移動
 #### ②雛形ファイルをコピーして新しいSchemaファイルを作成
+_SKELETONディレクトリにある_SKELETON.schmea.jsonファイルをコピーして recipe.schema.jsonファイルを作成します。
 ```
 cp _SKELETON/_SKELETON.schema.json recipe.schema.json
 ```
