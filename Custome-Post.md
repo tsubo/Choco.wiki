@@ -207,13 +207,13 @@ $app->get('/recipe', function() use ($app, $config) {
   // JSONデータからページネーションオブジェクトを取得
   // status が'公開'の物を抽出
   // configで指定された件数分、ページを指定して取得
-  $pagenation = $json->getPagination($page, $config['recipe']['limit_per_page'], function($data) {
+  $pagination = $json->getPagination($page, $config['recipe']['limit_per_page'], function($data) {
     return ($data['status'] === '公開') ? true : false;
   });
 
   // テンプレートに渡すパレメータ配列をセット
   $data = array(
-    'pagenation' => $pagination
+    'pagination' => $pagination
   );
   // テンプレートを表示
   $app->render('page/recipe/index.html.twig', $data);
