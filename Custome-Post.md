@@ -340,14 +340,12 @@ post.html.twig
       <p>{{post['概要']|raw}}</p>
 
       <h3><span class="glyphicon glyphicon-ok"></span> 材料</h3>
-      <div class="well">
-        <p>{{post['材料']|raw}}</p>
-      </div>
+      <p>{{post['材料']|raw}}</p>
+      <hr>
 
       <h3><span class="glyphicon glyphicon-ok"></span> 手順</h3>
-      <div class="well">
-        <p>{{post['手順']|raw}}</p>
-      </div>
+      <p>{{post['手順']|raw}}</p>
+      <hr>
 
       {# meta info #}
       {% include 'partial/blog/post_meta.html.twig' with {'url_name': 'recipe_list_filter'} %}
