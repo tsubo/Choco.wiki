@@ -162,7 +162,7 @@ id, title, category, tag, status, update_at, created_at
 もし、編集画面で全項目が表示されない場合は JSON Schemaの記述ミスがあると思われます。[JSON Schema syntax validation](https://json-schema-validator.herokuapp.com/syntax.jsp)でチェックしてください。
 
 #### ④レシピの画像保存領域を作成
-webroot/imgディレクトリに移動して、recipeディレクトリを作成します。
+webroot/imgディレクトリに移動して、recipeディレクトリを作成します。recipeディレクトリを作成することで、ブログやページで使用する画像とレシピの画像を分けて管理することができます。
 ```
 cd webroot/img
 mkdir recipe
