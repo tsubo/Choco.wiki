@@ -82,7 +82,7 @@ blog.schema.json
 
 JSON Schemaの追加例
 ------------------
-ここでは、JSON Schemaを追加して管理画面から料理のレシピを追加してページに表示する方法をご紹介します。
+ここでは、JSON Schemaを追加して管理画面から料理のレシピを登録する方法をご紹介します。また、登録したレシピを画面に表示する方法も合わせて実装します。
 
 #### ①雛形ファイルをコピーして新しいSchemaファイルを作成
 schemaディレクトリに移動して_SKELETONディレクトリにある_SKELETON.schmea.jsonファイルをコピーし、recipe.schema.jsonファイルを作成します。
