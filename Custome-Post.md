@@ -223,7 +223,6 @@ $app->get('/recipe', function() use ($app, $config) {
 
 #### ⑧レシピページを作成
 Routing処理から呼び出している、レシピ一覧とレシピ内容のページを作成します。
-
 * view/pageディレクトリにrecipeディレクトリを作成
 * index.html.twigと post.html.twigを作成
 
