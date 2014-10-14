@@ -101,6 +101,7 @@ recipeメニューをクリックすると、データ一覧がまだ１件も�
 雛形からコピーした recipe.schema.jsonをレシピ様に修正します。
 * title を変更
 * some_property1, some_property2を削除
+* categoryを選択式に変更
 * 以下の項目を追加 
  
 項目名|データ型|内容
