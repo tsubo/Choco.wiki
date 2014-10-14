@@ -100,7 +100,7 @@ recipeメニューをクリックすると、画像一覧がまだ１件も画�
 ここで、管理画面からレシピを何件か入力します。  
 「写真」入力項目には④で作成したレシピの画像保存領域にアップロードした画像ファイルのURLを入力します。
 
-#### ⑥環境設定追加
+#### ⑥環境設定を追加
 環境設定ファイルでレシピ一覧画面で表示可能な件数を指定可能にします。
 
 config.php
@@ -114,5 +114,99 @@ $config['recipe'] = array(
 ```
 
 #### ⑦Routing処理を追加
+```
+/*
+ * Config初期値設定
+ */
+if (isset($config['recipe'])) {
+  // recipeの環境設定デフォルトを設定
+  $default_config_recipe = array(
+    'limit_per_page' => 5,
+  );
+  // config.phpに記述があればデフォルト値を上書き
+  $config['recipe'] = array_merge($default_config_recipe, $config['recipe']);
+}
+
+/*
+ * GETメソッドで /recipe/:filter/:value がリスエストされたら
+ * recip.json ファイルを読み込み
+ * :filterの値が:valueであるデータを抽出、ページングして
+ * recipe/index.html.twigに表示する
+ *
+ * このRoutingは categoryやtagを指定した検索に使用する
+ */
+$app->get('/recipe/:filter/:value', function($filter, $value) use ($app, $config) {
+  // REQUESTからpageパラメータを取得
+  $page = $app->request()->get('page');
+  $page = empty($page) ? 1 : $page;
+
+  // JSONデータファイルを読み込み
+  $json = new JsonFile(DATA_PATH . '/recipe.json');
+  // 新しいデータを上に表示する為、並べ替え
+  $json->reverse();
+  // JSONデータからページネーションオブジェクトを取得
+  // status が'公開'の物でかつ :filterの値が:valueの物を抽出
+  // configで指定された件数分、ページを指定して取得
+  $pagination = $json->getPagination($page, $config['recipe']['limit_per_page'], function($data) use ($filter, $value){
+    return ($data['status'] === '公開' && $data[$filter] === $value) ? true : false;
+  });
+  $data = array(
+    'pagination' => $pagination,
+    'filter' => array(
+      'type' => $filter,
+      'value' => $value
+    )
+  );
+  $app->render('page/recipe/index.html.twig', $data);
+})->name('recipe_list_filter');
+
+/*
+ * GETメソッドで /recipe/:id がリスエストされたら
+ * recip.json ファイルを読み込み、:idに対応するデータを抽出して
+ * recipe/post.html.twigに表示する
+ */
+$app->get('/recipe/:id', function($id) use ($app) {
+  // JSONデータファイルを読み込み
+  $json = new JsonFile(DATA_PATH . '/recipe.json');
+  // :id に対応するデータを抽出
+  $post = $json->find($id);
+
+  // テンプレートに渡すパレメータ配列をセット
+  $data = array(
+    'post' => $post
+  );
+  // テンプレートを表示
+  $app->render('page/recipe/post.html.twig', $data);
+})->name('recipe_post');  // SlimのRoute Name機能で'/recipe/:id'に'recipe_post'と言う名前を割り当て
+
+/*
+ * GETメソッドで /recipe がリスエストされたら
+ * recip.json ファイルを読み込み、レシピ一覧をページングして
+ * recipe/index.html.twigに表示する
+ */
+$app->get('/recipe', function() use ($app, $config) {
+  // REQUESTからpageパラメータを取得
+  $page = $app->request()->get('page');
+  $page = empty($page) ? 1 : $page;
+
+  // JSONデータファイルを読み込み
+  $json = new JsonFile(DATA_PATH . '/recipe.json');
+  // 新しいデータを上に表示する為、並べ替え
+  $json->reverse();
+  // JSONデータからページネーションオブジェクトを取得
+  // status が'公開'の物をconfigで指定された件数分、ページを指定して取得
+  $pagenation = $json->getPagination($page, $config['recipe']['limit_per_page'], function($data) {
+    return ($data['status'] === '公開') ? true : false;
+  });
+
+  // テンプレートに渡すパレメータ配列をセット
+  $data = array(
+    'pagenation' => $pagination
+  );
+  // テンプレートを表示
+  $app->render('page/recipe/index.html.twig', $data);
+});
+```
+
 #### ⑧レシピページを作成
 #### ⑨メニューにレシピを作成
