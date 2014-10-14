@@ -168,6 +168,8 @@ recipeメニューをクリックすると、データ一覧がまだ１件も�
   }
 }
 ```
+Chocoでは以下の項目は管理画面で使用している為、必須となります。削除しないでください。  
+id, title, category, tag, status, update_at, created_at
 
 #### ⑤管理画面でデータを入力
 #### ⑥Routing処理を追加
