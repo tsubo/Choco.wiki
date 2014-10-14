@@ -114,7 +114,8 @@ $config['recipe'] = array(
 ```
 
 #### ⑦Routing処理を追加
-configの初期値設定処理と以下の3つのRouting処理を controller/routing.phpに追加。
+管理画面から入力したレシピデータをサイトに表示する為に、Routing処理を記述します。
+controller/routing.phpに configの初期値設定処理と以下の3つのRouting処理を追加します。
 
 メソッド|URL                     |内容
 -------|------------------------|--------------------
