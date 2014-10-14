@@ -308,6 +308,62 @@ index.html.twig
 {% endblock %} {# layout #}
 ```
 
+post.html.twig
+```
+{% extends "layout/base.html.twig" %}
+
+{% block page_title %}レシピ{% endblock %}
+{% block body_id %}recipe-post{% endblock %}
+
+{#--------------------
+ # document header
+ #--------------------#}
+{% block doc_header %}
+  {% embed 'partial/doc_header.html.twig' %}
+    {% block content %}
+    <h1>レシピ</h1>
+    <p class="lead">我が家の健康レシピ</p>
+    {% endblock %}
+  {% endembed %}
+{% endblock %} {# dec_header #}
+
+{% block layout %}
+  {% embed 'layout/8-4.html.twig' %}
+    {#--------------------
+     # content
+     #--------------------#}
+    {% block content %}
+      <img class="img-responsive img-thumbnail" src="{{post['写真']}}" alt="{{post.title}}">
+      <h2>{{post.title}}</h2>
+      <p>{{post['概要']|raw}}</p>
+
+      <h3><span class="glyphicon glyphicon-ok"></span> 材料</h3>
+      <div class="well">
+        <p>{{post['材料']|raw}}</p>
+      </div>
+
+      <h3><span class="glyphicon glyphicon-ok"></span> 手順</h3>
+      <div class="well">
+        <p>{{post['手順']|raw}}</p>
+      </div>
+
+      {# meta info #}
+      {% include 'partial/blog/post_meta.html.twig' with {'url_name': 'recipe_list_filter'} %}
+    {% endblock %} {# content #}
+
+    {#--------------------
+     # sidebar
+     #--------------------#}
+    {% block sidebar %}
+      {% include 'partial/blog/sidebar_post.html.twig' with {
+        'data_name': 'recipe',
+        'url_name': 'recipe_list_filter'
+      } %}
+    {% endblock %}
+  {% endembed %}
+{% endblock %} {# layout #}
+```
+
 #### ⑨メニューにレシピを作成
 view/partial/header.html.twig
 ```
