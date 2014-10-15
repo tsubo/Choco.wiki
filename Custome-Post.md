@@ -265,7 +265,9 @@ index.html.twig
       {% for post in pagination %}
         <div class="row recipe-row">
           <div class="col-md-4">
-            <img class="img-responsive img-thumbnail" src="{{post['写真']}}" alt="{{post.title}}">
+            <a href="{{ urlFor('recipe_post', {'id': post.id}) }}">
+              <img class="img-responsive img-thumbnail" src="{{post['写真']}}" alt="{{post.title}}">
+            </a>
           </div>
           <div class="col-md-8">
             {# title #}
