@@ -45,18 +45,15 @@ recipe.schema.json
     "概要": {
       "propertyOrder" : 11,
       "type": "string",
-      "format": "html",        <-- HTMLを入力
-      "options": {
-        "wysiwyg": true        <-- WYSIWYGエディタを使う
-      },
+      "format": "textarea",    <-- 複数行入力する
       "minLength": 1
     },
     "材料": {
       "propertyOrder" : 12,
       "type": "string",
-      "format": "html",
+      "format": "html",        <-- HTMLを入力
       "options": {
-        "wysiwyg": true
+        "wysiwyg": true        <-- WYSIWYGエディタを使う
       },
       "minLength": 1
     },
