@@ -22,7 +22,4 @@ Chocoはフロントエンドのフレームワーク（HTML,CSS,JS）に [Boots
 #### [Swift Mailer](http://swiftmailer.org/)
 お問い合わせフォームのメール送信機能として使用
 
-#### [knp-componens](https://github.com/KnpLabs/knp-components)
-一覧画面でページングを行うライブラリ
-
 
