@@ -17,5 +17,4 @@
  - [Json Schema](https://github.com/tsubo/Choco/wiki/Json-Schema)
  - [Custom Field](https://github.com/tsubo/Choco/wiki/Custome-Field)
  - [Custom Post](https://github.com/tsubo/Choco/wiki/Custome-Post)
- - [Mail Form](https://github.com/tsubo/Choco/wiki/Mail-Form)
  - [Debug](https://github.com/tsubo/Choco/wiki/Debug)
