@@ -53,6 +53,6 @@ webroot/theme/
 
 おすすめのBootstrapテーマサイト
 -----------------------------
-[WrapBootstrap](https://wrapbootstrap.com) - Bootstrapのテーマ・テンプレートストア
-[Creative Market](https://creativemarket.com/themes/bootstrap) - テーマや写真素材等のストア。Bootstrapのテーマコーナ有り
-http://themeforest.net
+- [WrapBootstrap](https://wrapbootstrap.com) - Bootstrapのテーマ・テンプレートストア
+- [Creative Market](https://creativemarket.com/themes/bootstrap) - テーマや写真素材等のストア。Bootstrapのテーマコーナ有り
+- [ThemeForest](http://themeforest.net) - テーマのストア。Bootstrapをキーワードにして検索
