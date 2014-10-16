@@ -51,7 +51,7 @@ webroot/theme/
 └── yeti
 ```
 
-おすすめのBootstrapテーマサイト
+おすすめのBootstrapテーマストア
 -----------------------------
 - [WrapBootstrap](https://wrapbootstrap.com) - Bootstrapのテーマ・テンプレートストア
 - [Creative Market](https://creativemarket.com/themes/bootstrap) - 素材のストア。Bootstrapのコーナ有り
