@@ -99,8 +99,9 @@ recipeメニューをクリックすると、画像一覧がまだ１件も画�
 
 レシピの表示(Routingとテンプレートの追加)
 --------------------------------------
+ここまでで、レシピを管理画面から登録出来るようになりました。ここからはレシピをサイトのページに表示する方法を説明いたします。
 
-#### ⑥環境設定を追加
+#### ①環境設定を追加
 環境設定ファイルでレシピ一覧画面で表示可能な件数を指定可能にします。
 
 config.php
@@ -113,7 +114,7 @@ $config['recipe'] = array(
 );
 ```
 
-#### ⑦Routing処理を追加
+#### ②Routing処理を追加
 管理画面から入力したレシピデータをサイトに表示する為に、Routing処理を記述します。
 controller/routing.phpに configの初期値設定処理と以下の3つのRouting処理を追加します。
 
@@ -221,7 +222,7 @@ $app->get('/recipe', function() use ($app, $config) {
 });
 ```
 
-#### ⑧レシピページを作成
+#### ③レシピページを作成
 Routing処理から呼び出している、レシピ一覧とレシピ内容のページを作成します。
 * view/pageディレクトリにrecipeディレクトリを作成
 * index.html.twigと post.html.twigを作成
@@ -366,7 +367,7 @@ post.html.twig
 {% endblock %} {# layout #}
 ```
 
-#### ⑨メニューにレシピを作成
+#### ④メニューにレシピを作成
 サイトのメニューにレシピ一覧へのリンクを作成します。
 
 view/partial/header.html.twig
@@ -384,7 +385,7 @@ view/partial/header.html.twig
 ...
 ```
 
-#### ⑩動作確認
+#### ⑤動作確認
 メニューからレシピ一覧を表示して動作確認を行います。レシピ内容の表示やサイドバーからカテゴリやタグで絞ったレシピ一覧も表示できます。
 
 今回のサンプルでよく分からなかった所は [Slim Framework](http://www.slimframework.com/)や[Twigテンプレート](http://twig.sensiolabs.org/)、[Bootstrap](http://getbootstrap.com/)、[JSON Editor](https://github.com/jdorn/json-editor)のサイトで確認してみてください。
