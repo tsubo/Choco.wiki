@@ -151,7 +151,8 @@ view/partial/
 │   └── sidebar_admin_json.html.twig        # jsonデータ（ブログ）用サブメニュー
 │
 ├── blog                                    # ブログ関連のテンプレートを格納
-│   ├── post_meta.html.twig                 # ブログのメタデータ表示
+│   ├── post_calendar.html.twig             # ブログのカレンダ
+│   ├── post_meta.html.twig                 # ブログのメタデータ
 │   └── sidebar_blog.html.twig              # ブログのサイドバー
 │
 ├── doc_header.html.twig                    # ドキュメントヘッダ
